@@ -1,10 +1,19 @@
-# Hurdle-BB-IRT
+# Crash or Capability? (`hurdle-bb-irt`)
 
-This repository contains the code and data for *Crash or Capability? Hurdle Beta-Binomial IRT for Repeated-Trial Agent Evaluation* (2026).
+> **One pass rate hides whether an AI agent failed the task, timed out, or just got lucky.**  
+> Statistical modeling of **67,548** Terminal-Bench 2.0 trials (25 models × 18 harnesses) to predict 5-run reliability (`Pass^5`) for unseen model–harness pairs — **100% CPU, $0 API cost, 45s quickstart**.
 
-A single pass rate mixes trial non-completions (exceptions such as timeouts that fail post-timeout verification), Stage-2 solve capability, and within-cell rollout dispersion. Hurdle-BB-IRT models them in two stages. Stage 1 fits a completion hurdle (Binomial in our frozen Phase 1–3 analysis plan, extended post hoc to Beta-Binomial). Stage 2 fits a Beta-Binomial 2PL item response model with dispersion terms across models, harnesses, and tasks. Post-hoc ablations show that at cold start (`K_0=0`), task discrimination `a_i` drives most of the gain over a Binomial GLMM. The Beta-Binomial law alone adds only the cold-start wedge gain. Once probe trials exist (`K_0=2`), the Beta-Binomial law alone beats the GLMM on all four metrics. Harness and task dispersion add a further gain, while per-model dispersion `kappa_m` adds none. A Beta-Binomial Stage 1 preserves the diagnostic hurdle split with no significant RMSE loss.
+### TL;DR — 4 Surprising Findings from 67k Agent Runs
 
-All results use public Terminal-Bench 2.0 trial logs and the `monkey_business` MATH samples. The Terminal-Bench funnel spans 68,438 parsed trials, 67,548 primary-run trials, and 42,353 2-core trials across 25 models, 18 harnesses, and 95 pairs. Everything runs on CPU and spends $0 on APIs.
+- **13.4% of Harbor runs never finish (92% timeouts) — and timeouts cluster.**  
+  Removing non-completions lifts mean `Pass^5` (`0.244 → 0.282`) without flipping leaderboard ranks. Treating timeouts as i.i.d. coin flips under-predicts 5-run completion (`57%` vs. `67%` observed); a Beta-Binomial hurdle fixes calibration (`ECE 0.102 → 0.010`).
+- **Models aren't "consistent" — tasks and harnesses are.**  
+  Across 42k repeated trials (95 pairs), per-model consistency adds **zero** holdout accuracy (`|ΔRMSE| ≤ 0.0003`). Predicting `Pass^5` beats recent IRT baselines and a hierarchical Binomial GLMM (`0.306` vs. `0.317` cold-start; `0.217` vs. `0.227` with 2 probes) via **task discrimination** and **Beta-Binomial task/harness dispersion**.
+- **Simple beats fancy for RL prompt filtering.**  
+  Picking tasks whose predicted `Pass@1` is closest to `50%` yields `51.4%` mixed GRPO groups (vs. `42.7%` for fixed `30–70%` filters) — matching the full dispersion wedge (`51.2%`) with zero extra complexity.
+- **Small eval grids cannot rank harnesses.**  
+  Model–harness interaction spread (`σ = 0.39`) outweighs standalone harness effects (`σ = 0.30`), so small crossed grids cannot reliably rank harnesses alone.
+
 
 ## Requirements
 
