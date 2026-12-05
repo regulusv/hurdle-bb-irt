@@ -1,8 +1,6 @@
 # Hurdle-BB-IRT
 
-Code and data for the Stanford CS321M (AI Measurement Science) final project:
-
-> **Crash or Capability? Hurdle Beta-Binomial IRT for Repeated-Trial Agent Evaluation.** Gilbert Gao, 2026.
+This repository contains the code and data for *Crash or Capability? Hurdle Beta-Binomial IRT for Repeated-Trial Agent Evaluation* (2026).
 
 A single pass rate mixes trial non-completions (exceptions such as timeouts that fail post-timeout verification), Stage-2 solve capability, and within-cell rollout dispersion. Hurdle-BB-IRT models them in two stages. Stage 1 fits a completion hurdle (Binomial in our frozen Phase 1–3 analysis plan, extended post hoc to Beta-Binomial). Stage 2 fits a Beta-Binomial 2PL item response model with dispersion terms across models, harnesses, and tasks. Post-hoc ablations show that at cold start (`K_0=0`), task discrimination `a_i` drives most of the gain over a Binomial GLMM. The Beta-Binomial law alone adds only the cold-start wedge gain. Once probe trials exist (`K_0=2`), the Beta-Binomial law alone beats the GLMM on all four metrics. Harness and task dispersion add a further gain, while per-model dispersion `kappa_m` adds none. A Beta-Binomial Stage 1 preserves the diagnostic hurdle split with no significant RMSE loss.
 
@@ -80,7 +78,7 @@ Every random step uses a fixed seed. Our logged clean-room rebuild (`outputs/rep
 | `data/raw/` | Task definitions and local input caches (see `data/README.md`) |
 | `data/processed/` | Trial, cell, and task tables used by every model |
 | `outputs/` | Every JSON artifact and figure quoted in the paper |
-| `experiments/harbor_grid/` | Post-course causal experiment and pre-spend simulation (dry run by default, $0 spent in the course) |
+| `experiments/harbor_grid/` | Planned causal experiment and budget simulation (dry run by default, $0 in API charges) |
 
 ## Data sources and licenses
 
