@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.venv_repro/
+
+# Rebuilt by `python -m src.data.run_phase1` from data/raw
+data/interim/
+# Unused API dumps
+data/raw/hf_leaderboard_api.json
+data/raw/subs_tree.json
+
+# Local run logs and quickstart output
+outputs/repro_logs/*.log
+outputs/quickstart/
+
+# Local paper and per-variant predictions
+/paper/
+/outputs/phase3/posthoc_ablation_preds.parquet
+
+# Downloaded benchmark logs and packed per-sample outcomes
+data/raw/harbor/
+data/raw/yoonholee/
+data/processed/monkey_business_bits.npz

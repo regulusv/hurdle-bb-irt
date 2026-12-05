@@ -1,0 +1,5 @@
+{
+  "_comment": "USD per million tokens. Fill in current list prices before a paid run; the pilot aborts if a trial's cost cannot be computed.",
+  "deepseek/deepseek-chat": {"input": null, "output": null},
+  "openai/gpt-5-mini": {"input": null, "output": null}
+}

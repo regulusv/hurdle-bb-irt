@@ -1,0 +1,492 @@
+{
+  "status": "post hoc (exploratory); not in the pre-analysis plan",
+  "diagnosis": "With the pre-registered linear 801-point grid the first interior point is 0.00125. For pythia-70m (73% of problems at p = 0, smallest non-zero p = 1e-4) one difficulty stratum cannot reproduce its count law, the 1e-9 band fallback is infeasible too, and the stratum contributes [0, 1] (strat interval [0.024, 0.274] vs pooled [0.0269, 0.0271]). A log-spaced grid removes the infeasibility. Small residual violations (pythia-160m lower end, 1.8e-4) remain because count laws near the boundary of the moment space are matched only within the HiGHS tolerance (1e-7) on a grid that lacks the true atoms. The fix adds the true atoms, sets a 1e-10 tolerance, and retries with the HiGHS interior-point solver when the default solver reports numerical difficulties (pythia-70m strata, q_4 about 1e-8).",
+  "fix": "grid = linspace(0, 1, 801) plus 200 geometric points in [1e-9, 0.5] and their mirror images 1 - x (make_grid(spacing='loglinear')); for the exact (identification) LP also add the unit's true per-problem rates to the grid and set the HiGHS feasibility tolerance to 1e-10",
+  "primary": "loglinear_plus_true_support",
+  "grid_points": 1199,
+  "identification_exact": {
+    "shipped_linear_801": {
+      "pooled_mean_width": 0.20535709070369368,
+      "strat_mean_width": 0.08765878391663132,
+      "width_reduction_frac": 0.5731397264333438,
+      "max_nesting_violation": 0.2468138721846948,
+      "n_units_infeasible": 1,
+      "per_unit": {
+        "all/gemma-2b": {
+          "pooled_lower": 0.3752681334359913,
+          "pooled_upper": 0.8619973652052086,
+          "pooled_width": 0.48672923176921734,
+          "pooled_feasible": true,
+          "strat_lower": 0.5511167670518131,
+          "strat_upper": 0.6558526950051234,
+          "strat_width": 0.10473592795331033,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/gemma-7b": {
+          "pooled_lower": 0.553514733507145,
+          "pooled_upper": 0.9753851049618435,
+          "pooled_width": 0.4218703714546985,
+          "pooled_feasible": true,
+          "strat_lower": 0.7188238291092189,
+          "strat_upper": 0.83346045943968,
+          "strat_width": 0.11463663033046101,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/llama-3-70b-instruct": {
+          "pooled_lower": 0.7367442433210185,
+          "pooled_upper": 0.9965425958420708,
+          "pooled_width": 0.2597983525210523,
+          "pooled_feasible": true,
+          "strat_lower": 0.7860164772385978,
+          "strat_upper": 0.9733538882165034,
+          "strat_width": 0.18733741097790557,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/llama-3-8b": {
+          "pooled_lower": 0.47747500630754824,
+          "pooled_upper": 0.9367248451643018,
+          "pooled_width": 0.4592498388567535,
+          "pooled_feasible": true,
+          "strat_lower": 0.6702243324734417,
+          "strat_upper": 0.7515544001140211,
+          "strat_width": 0.08133006764057937,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/llama-3-8b-instruct": {
+          "pooled_lower": 0.6039803315925194,
+          "pooled_upper": 0.9875252579229302,
+          "pooled_width": 0.3835449263304108,
+          "pooled_feasible": true,
+          "strat_lower": 0.7295822265558273,
+          "strat_upper": 0.8177813268899907,
+          "strat_width": 0.08819910033416345,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-1.4b": {
+          "pooled_lower": 0.2701837195843291,
+          "pooled_upper": 0.3760892600440676,
+          "pooled_width": 0.10590554045973855,
+          "pooled_feasible": true,
+          "strat_lower": 0.28870863624549076,
+          "strat_upper": 0.340269813450624,
+          "strat_width": 0.05156117720513326,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-12b": {
+          "pooled_lower": 0.36738659131875817,
+          "pooled_upper": 0.514491618979884,
+          "pooled_width": 0.14710502766112588,
+          "pooled_feasible": true,
+          "strat_lower": 0.3897810440368318,
+          "strat_upper": 0.46514896519364896,
+          "strat_width": 0.07536792115681717,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-160m": {
+          "pooled_lower": 0.11933047229263816,
+          "pooled_upper": 0.12080068216710915,
+          "pooled_width": 0.0014702098744709957,
+          "pooled_feasible": true,
+          "strat_lower": 0.11914140508510765,
+          "strat_upper": 0.11989579209624962,
+          "strat_width": 0.0007543870111419715,
+          "strat_feasible": true,
+          "nesting_violation": 0.00018906720753050776
+        },
+        "all/pythia-1b": {
+          "pooled_lower": 0.21072653859418378,
+          "pooled_upper": 0.25244242771643266,
+          "pooled_width": 0.041715889122248884,
+          "pooled_feasible": true,
+          "strat_lower": 0.21581384324704958,
+          "strat_upper": 0.2363583319975642,
+          "strat_width": 0.020544488750514622,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-2.8b": {
+          "pooled_lower": 0.2900388129711293,
+          "pooled_upper": 0.4811695275485516,
+          "pooled_width": 0.19113071457742226,
+          "pooled_feasible": true,
+          "strat_lower": 0.32839906845450645,
+          "strat_upper": 0.4157719415887067,
+          "strat_width": 0.08737287313420022,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-410m": {
+          "pooled_lower": 0.17816120241762678,
+          "pooled_upper": 0.1959586920885258,
+          "pooled_width": 0.017797489670899003,
+          "pooled_feasible": true,
+          "strat_lower": 0.17960978633306607,
+          "strat_upper": 0.19047615811651078,
+          "strat_width": 0.010866371783444712,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-6.9b": {
+          "pooled_lower": 0.31369827423895336,
+          "pooled_upper": 0.4667720210719275,
+          "pooled_width": 0.15307374683297414,
+          "pooled_feasible": true,
+          "strat_lower": 0.34172519448980165,
+          "strat_upper": 0.40843825485272933,
+          "strat_width": 0.06671306036292768,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-70m": {
+          "pooled_lower": 0.026858958642567266,
+          "pooled_upper": 0.027109798659572748,
+          "pooled_width": 0.00025084001700548253,
+          "pooled_feasible": true,
+          "strat_lower": 0.02377889656865992,
+          "strat_upper": 0.27392367084426755,
+          "strat_width": 0.25014477427560766,
+          "strat_feasible": false,
+          "nesting_violation": 0.2468138721846948
+        }
+      }
+    },
+    "loglinear": {
+      "pooled_mean_width": 0.205401911510759,
+      "strat_mean_width": 0.06847337745238218,
+      "width_reduction_frac": 0.6666370972463149,
+      "max_nesting_violation": 0.0001838251369039312,
+      "n_units_infeasible": 0,
+      "per_unit": {
+        "all/gemma-2b": {
+          "pooled_lower": 0.3752681334359915,
+          "pooled_upper": 0.8619973652052086,
+          "pooled_width": 0.4867292317692171,
+          "pooled_feasible": true,
+          "strat_lower": 0.5511138463266452,
+          "strat_upper": 0.6558866154059059,
+          "strat_width": 0.1047727690792607,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/gemma-7b": {
+          "pooled_lower": 0.5535147335071432,
+          "pooled_upper": 0.975385104921891,
+          "pooled_width": 0.4218703714147478,
+          "pooled_feasible": true,
+          "strat_lower": 0.7188199721851506,
+          "strat_upper": 0.8334880104076977,
+          "strat_width": 0.11466803822254712,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/llama-3-70b-instruct": {
+          "pooled_lower": 0.7367442433210184,
+          "pooled_upper": 0.9965426028811408,
+          "pooled_width": 0.2597983595601224,
+          "pooled_feasible": true,
+          "strat_lower": 0.7860164689736464,
+          "strat_upper": 0.973365597439132,
+          "strat_width": 0.18734912846548557,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/llama-3-8b": {
+          "pooled_lower": 0.47747356857378975,
+          "pooled_upper": 0.9367248451643037,
+          "pooled_width": 0.4592512765905139,
+          "pooled_feasible": true,
+          "strat_lower": 0.6702190911037259,
+          "strat_upper": 0.7515651117759996,
+          "strat_width": 0.0813460206722737,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/llama-3-8b-instruct": {
+          "pooled_lower": 0.6039803315925194,
+          "pooled_upper": 0.9875295025910913,
+          "pooled_width": 0.3835491709985719,
+          "pooled_feasible": true,
+          "strat_lower": 0.7295818792990517,
+          "strat_upper": 0.817796796489172,
+          "strat_width": 0.08821491719012031,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-1.4b": {
+          "pooled_lower": 0.2701837195843274,
+          "pooled_upper": 0.37629161788696375,
+          "pooled_width": 0.10610789830263634,
+          "pooled_feasible": true,
+          "strat_lower": 0.2887049659816895,
+          "strat_upper": 0.3403337610751017,
+          "strat_width": 0.05162879509341223,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-12b": {
+          "pooled_lower": 0.367386600798843,
+          "pooled_upper": 0.5145876686820734,
+          "pooled_width": 0.1472010678832304,
+          "pooled_feasible": true,
+          "strat_lower": 0.38976838723358037,
+          "strat_upper": 0.4652184120144996,
+          "strat_width": 0.07545002478091922,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-160m": {
+          "pooled_lower": 0.11931521425038794,
+          "pooled_upper": 0.1208156861427847,
+          "pooled_width": 0.0015004718923967708,
+          "pooled_feasible": true,
+          "strat_lower": 0.119131389113484,
+          "strat_upper": 0.11991027663024997,
+          "strat_width": 0.0007788875167659692,
+          "strat_feasible": true,
+          "nesting_violation": 0.0001838251369039312
+        },
+        "all/pythia-1b": {
+          "pooled_lower": 0.21072414151584962,
+          "pooled_upper": 0.2524449935895383,
+          "pooled_width": 0.0417208520736887,
+          "pooled_feasible": true,
+          "strat_lower": 0.21580795124870045,
+          "strat_upper": 0.2364447265860095,
+          "strat_width": 0.020636775337309066,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-2.8b": {
+          "pooled_lower": 0.2900388285752368,
+          "pooled_upper": 0.4812937913161135,
+          "pooled_width": 0.19125496274087672,
+          "pooled_feasible": true,
+          "strat_lower": 0.32839380077623437,
+          "strat_upper": 0.41583165752600326,
+          "strat_width": 0.0874378567497689,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-410m": {
+          "pooled_lower": 0.17815815641453847,
+          "pooled_upper": 0.19600607717662366,
+          "pooled_width": 0.01784792076208519,
+          "pooled_feasible": true,
+          "strat_lower": 0.1796037139677954,
+          "strat_upper": 0.19053680739719378,
+          "strat_width": 0.010933093429398383,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-6.9b": {
+          "pooled_lower": 0.31369827423895313,
+          "pooled_upper": 0.4667739014937441,
+          "pooled_width": 0.15307562725479096,
+          "pooled_feasible": true,
+          "strat_lower": 0.34172132199568983,
+          "strat_upper": 0.4084926403311712,
+          "strat_width": 0.06677131833548139,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-70m": {
+          "pooled_lower": 0.026858463821046286,
+          "pooled_upper": 0.027176102218035236,
+          "pooled_width": 0.0003176383969889507,
+          "pooled_feasible": true,
+          "strat_lower": 0.02681242931194125,
+          "strat_upper": 0.026978711320166965,
+          "strat_width": 0.00016628200822571548,
+          "strat_feasible": true,
+          "nesting_violation": 4.603450910503626e-05
+        }
+      }
+    },
+    "loglinear_plus_true_support": {
+      "pooled_mean_width": 0.20541409363106652,
+      "strat_mean_width": 0.06845089954357703,
+      "width_reduction_frac": 0.6667662946899929,
+      "max_nesting_violation": 0.0,
+      "n_units_infeasible": 0,
+      "per_unit": {
+        "all/gemma-2b": {
+          "pooled_lower": 0.3752681334359921,
+          "pooled_upper": 0.8619973652052086,
+          "pooled_width": 0.48672923176921656,
+          "pooled_feasible": true,
+          "strat_lower": 0.5511109855429309,
+          "strat_upper": 0.655886615406335,
+          "strat_width": 0.10477562986340405,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/gemma-7b": {
+          "pooled_lower": 0.5535147335071438,
+          "pooled_upper": 0.9753851049618435,
+          "pooled_width": 0.42187037145469974,
+          "pooled_feasible": true,
+          "strat_lower": 0.7188199721851506,
+          "strat_upper": 0.8334891764920838,
+          "strat_width": 0.11466920430693317,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/llama-3-70b-instruct": {
+          "pooled_lower": 0.7367442433210192,
+          "pooled_upper": 0.99654260291926,
+          "pooled_width": 0.2597983595982408,
+          "pooled_feasible": true,
+          "strat_lower": 0.7860164689736464,
+          "strat_upper": 0.9733656078388105,
+          "strat_width": 0.18734913886516413,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/llama-3-8b": {
+          "pooled_lower": 0.4774735685737894,
+          "pooled_upper": 0.9367489705210706,
+          "pooled_width": 0.4592754019472812,
+          "pooled_feasible": true,
+          "strat_lower": 0.6702187557446551,
+          "strat_upper": 0.751565666184382,
+          "strat_width": 0.08134691043972697,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/llama-3-8b-instruct": {
+          "pooled_lower": 0.6039803315925196,
+          "pooled_upper": 0.9875295026415514,
+          "pooled_width": 0.38354917104903175,
+          "pooled_feasible": true,
+          "strat_lower": 0.7295818425728018,
+          "strat_upper": 0.8177967964891871,
+          "strat_width": 0.08821495391638534,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-1.4b": {
+          "pooled_lower": 0.2701837195843295,
+          "pooled_upper": 0.37629161788696863,
+          "pooled_width": 0.10610789830263911,
+          "pooled_feasible": true,
+          "strat_lower": 0.28871154443897595,
+          "strat_upper": 0.34033603334284557,
+          "strat_width": 0.051624488903869614,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-12b": {
+          "pooled_lower": 0.36738313688797897,
+          "pooled_upper": 0.5145876686820755,
+          "pooled_width": 0.14720453179409654,
+          "pooled_feasible": true,
+          "strat_lower": 0.38976722885690407,
+          "strat_upper": 0.4652224356428414,
+          "strat_width": 0.07545520678593731,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-160m": {
+          "pooled_lower": 0.11930534334727172,
+          "pooled_upper": 0.12081571541914993,
+          "pooled_width": 0.0015103720718782077,
+          "pooled_feasible": true,
+          "strat_lower": 0.11931736069683313,
+          "strat_upper": 0.1199103025244837,
+          "strat_width": 0.0005929418276505727,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-1b": {
+          "pooled_lower": 0.21072414151584984,
+          "pooled_upper": 0.25244547838858267,
+          "pooled_width": 0.04172133687273283,
+          "pooled_feasible": true,
+          "strat_lower": 0.21584651195684756,
+          "strat_upper": 0.2364453606055379,
+          "strat_width": 0.020598848648690327,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-2.8b": {
+          "pooled_lower": 0.290038812971128,
+          "pooled_upper": 0.48141326085152236,
+          "pooled_width": 0.19137444788039437,
+          "pooled_feasible": true,
+          "strat_lower": 0.32839329211360313,
+          "strat_upper": 0.4158560527664722,
+          "strat_width": 0.08746276065286906,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-410m": {
+          "pooled_lower": 0.17815815477491515,
+          "pooled_upper": 0.19600607717663066,
+          "pooled_width": 0.01784792240171551,
+          "pooled_feasible": true,
+          "strat_lower": 0.1796385652832607,
+          "strat_upper": 0.1905371866811665,
+          "strat_width": 0.010898621397905817,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-6.9b": {
+          "pooled_lower": 0.3136975560018277,
+          "pooled_upper": 0.46677400931650437,
+          "pooled_width": 0.15307645331467667,
+          "pooled_feasible": true,
+          "strat_lower": 0.34172051164647443,
+          "strat_upper": 0.40849967032366674,
+          "strat_width": 0.06677915867719231,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        },
+        "all/pythia-70m": {
+          "pooled_lower": 0.026858383470770852,
+          "pooled_upper": 0.02717610221803246,
+          "pooled_width": 0.0003177187472616083,
+          "pooled_feasible": true,
+          "strat_lower": 0.02688501800123777,
+          "strat_upper": 0.026978847782010484,
+          "strat_width": 9.382978077271398e-05,
+          "strat_feasible": true,
+          "nesting_violation": 0.0
+        }
+      }
+    }
+  },
+  "finite_sample_loglinear": {
+    "pooled_mean_width": 0.7145075515518047,
+    "strat_mean_width": 0.7348731971923999,
+    "width_reduction_frac": -0.02850305164216116,
+    "pooled_coverage": 1.0,
+    "strat_coverage": 1.0,
+    "pooled_infeasible_frac": 0.0,
+    "strat_infeasible_frac": 0.0,
+    "n_unit_reps": 1300,
+    "seconds": 149.39127254486084
+  },
+  "finite_sample_shipped_linear_801": {
+    "pooled_mean_width": 0.7144719406342155,
+    "strat_mean_width": 0.7348517923650015,
+    "width_reduction_frac": -0.02852435564186817,
+    "pooled_coverage": 1.0,
+    "strat_coverage": 1.0,
+    "pooled_infeasible_frac": 0.0,
+    "strat_infeasible_frac": 0.0,
+    "n_unit_reps": 1300
+  },
+  "gate3c_recomputed": {
+    "identification_width_reduction": 0.6667662946899929,
+    "identification_pass_ge_0.20": true,
+    "finite_sample_width_reduction": -0.02850305164216116,
+    "note": "post hoc recomputation; the pre-registered Gate 3C result in stratified_bounds.json is unchanged"
+  }
+}

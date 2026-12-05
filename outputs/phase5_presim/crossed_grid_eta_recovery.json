@@ -1,0 +1,234 @@
+{
+  "threshold": 0.92,
+  "generator_scales": {
+    "sd": {
+      "alpha": 0.7643870524955624,
+      "beta": 0.4919682654896197,
+      "gamma": 1.4229841591155836,
+      "u": 0.6167675558708099,
+      "theta": 1.6768415021434584,
+      "eta": 0.2973452719558487,
+      "nu": 0.38505629735068464,
+      "b": 2.2156804195296256,
+      "atilde": 0.48908286115286287,
+      "kappa": 0.3076866548323408,
+      "zeta": 0.6458535059498292,
+      "delta": 0.7284923139305587
+    },
+    "surv_intercept": 2.542851839008695,
+    "rho_intercept": -0.7102700673800727,
+    "b_mean": 0.4756185158519621
+  },
+  "designs": [
+    {
+      "n_models": 6,
+      "n_harnesses": 3,
+      "n_tasks": 30,
+      "k_trials": 5,
+      "n_trials": 2700,
+      "variant": "eb",
+      "planned": true,
+      "n_grids": 199,
+      "n_failed_fits": 0,
+      "n_sim_errors_skipped": 1,
+      "pooled": {
+        "theta": {
+          "pooled_r": 0.9815725191410655,
+          "rmse": 0.29937706311414863,
+          "sd_true": 1.5551109293601957,
+          "n_points": 1194
+        },
+        "eta": {
+          "pooled_r": 0.7311451418690003,
+          "rmse": 0.15238597711299648,
+          "sd_true": 0.21696648864495333,
+          "n_points": 597
+        },
+        "kappa": {
+          "pooled_r": 0.5357213277747667,
+          "rmse": 0.2652706660403014,
+          "sd_true": 0.27913712612272273,
+          "n_points": 1194
+        },
+        "zeta": {
+          "pooled_r": 0.8805018451579005,
+          "rmse": 0.24406186084437836,
+          "sd_true": 0.5028430614177622,
+          "n_points": 597
+        },
+        "b": {
+          "pooled_r": 0.9505459552174662,
+          "rmse": 0.6953836327482424,
+          "sd_true": 2.2049817507214096,
+          "n_points": 5970
+        }
+      },
+      "eta_pooled_r_ci95": [
+        0.6811048712579867,
+        0.7725179652739539
+      ],
+      "median_sigma_eta_hat": 0.1685789729704106,
+      "frac_sigma_eta_at_floor": 0.0,
+      "median_fit_seconds": 9.412137508392334,
+      "pass": false
+    },
+    {
+      "n_models": 6,
+      "n_harnesses": 3,
+      "n_tasks": 30,
+      "k_trials": 5,
+      "n_trials": 2700,
+      "variant": "fixed_eta",
+      "planned": false,
+      "n_grids": 199,
+      "n_failed_fits": 0,
+      "n_sim_errors_skipped": 1,
+      "pooled": {
+        "theta": {
+          "pooled_r": 0.9814747953064715,
+          "rmse": 0.29937051388770497,
+          "sd_true": 1.5551109293601957,
+          "n_points": 1194
+        },
+        "eta": {
+          "pooled_r": 0.7878081380343517,
+          "rmse": 0.15956341364534513,
+          "sd_true": 0.21696648864495333,
+          "n_points": 597
+        },
+        "kappa": {
+          "pooled_r": 0.5368301200700581,
+          "rmse": 0.2654920770841473,
+          "sd_true": 0.27913712612272273,
+          "n_points": 1194
+        },
+        "zeta": {
+          "pooled_r": 0.8801354951884567,
+          "rmse": 0.24464835622474904,
+          "sd_true": 0.5028430614177622,
+          "n_points": 597
+        },
+        "b": {
+          "pooled_r": 0.95055469436649,
+          "rmse": 0.6936920162246399,
+          "sd_true": 2.2049817507214096,
+          "n_points": 5970
+        }
+      },
+      "eta_pooled_r_ci95": [
+        0.7507317602647335,
+        0.8210803544278024
+      ],
+      "median_sigma_eta_hat": 1.0,
+      "frac_sigma_eta_at_floor": 0.0,
+      "median_fit_seconds": 8.987358808517456,
+      "pass": false
+    },
+    {
+      "n_models": 6,
+      "n_harnesses": 6,
+      "n_tasks": 15,
+      "k_trials": 5,
+      "n_trials": 2700,
+      "variant": "eb",
+      "planned": false,
+      "n_grids": 200,
+      "n_failed_fits": 7,
+      "n_sim_errors_skipped": 0,
+      "pooled": {
+        "theta": {
+          "pooled_r": 0.9795600366576981,
+          "rmse": 0.3163320617545171,
+          "sd_true": 1.5688252391320934,
+          "n_points": 1158
+        },
+        "eta": {
+          "pooled_r": 0.6911293287666891,
+          "rmse": 0.19177827568390934,
+          "sd_true": 0.2622588865685045,
+          "n_points": 1158
+        },
+        "kappa": {
+          "pooled_r": 0.5049442671903147,
+          "rmse": 0.2785726932890432,
+          "sd_true": 0.28083723512210573,
+          "n_points": 1158
+        },
+        "zeta": {
+          "pooled_r": 0.8047352186696276,
+          "rmse": 0.34014295031920766,
+          "sd_true": 0.5621599549192908,
+          "n_points": 1158
+        },
+        "b": {
+          "pooled_r": 0.9556362980828953,
+          "rmse": 0.6481696398793803,
+          "sd_true": 2.198195537182831,
+          "n_points": 2895
+        }
+      },
+      "eta_pooled_r_ci95": [
+        0.657174933715087,
+        0.7261667748231398
+      ],
+      "median_sigma_eta_hat": 0.2323094694645089,
+      "frac_sigma_eta_at_floor": 0.025906735751295335,
+      "median_fit_seconds": 8.839623928070068,
+      "pass": false
+    },
+    {
+      "n_models": 6,
+      "n_harnesses": 6,
+      "n_tasks": 15,
+      "k_trials": 5,
+      "n_trials": 2700,
+      "variant": "fixed_eta",
+      "planned": false,
+      "n_grids": 200,
+      "n_failed_fits": 1,
+      "n_sim_errors_skipped": 0,
+      "pooled": {
+        "theta": {
+          "pooled_r": 0.9812617937716928,
+          "rmse": 0.3010971010097224,
+          "sd_true": 1.562527284968334,
+          "n_points": 1194
+        },
+        "eta": {
+          "pooled_r": 0.7354697854915493,
+          "rmse": 0.22136820503966884,
+          "sd_true": 0.2607945056671116,
+          "n_points": 1194
+        },
+        "kappa": {
+          "pooled_r": 0.49903410277486354,
+          "rmse": 0.28068537969902213,
+          "sd_true": 0.28004442570415033,
+          "n_points": 1194
+        },
+        "zeta": {
+          "pooled_r": 0.8055881042236972,
+          "rmse": 0.3409751643323955,
+          "sd_true": 0.5644901252112681,
+          "n_points": 1194
+        },
+        "b": {
+          "pooled_r": 0.9591827822867729,
+          "rmse": 0.6224575736816782,
+          "sd_true": 2.1969817761478567,
+          "n_points": 2985
+        }
+      },
+      "eta_pooled_r_ci95": [
+        0.705605863828339,
+        0.7632351563776599
+      ],
+      "median_sigma_eta_hat": 1.0,
+      "frac_sigma_eta_at_floor": 0.0,
+      "median_fit_seconds": 8.390352725982666,
+      "pass": false
+    }
+  ],
+  "planned_pass": false,
+  "note": "Recovery is pooled over all converged grids. Same bar as Gate 2C (r >= 0.92). A design passes only if at most 5% of grids fail to fit."
+}

@@ -1,0 +1,328 @@
+{
+  "config": {
+    "n_rollouts_observed": 4,
+    "k_target": 64,
+    "n_reps": 100,
+    "n_strata": 4,
+    "alpha": 0.05,
+    "grid_size": 801,
+    "seed": 20261118,
+    "band": "Bonferroni Clopper-Pearson on the count law (per stratum alpha/S)",
+    "stratifier": "leave-one-model-out binomial Rasch b_i on subsampled counts",
+    "units": [
+      {
+        "group": "all",
+        "model_id": "gemma-2b",
+        "n_problems": 128,
+        "truth_pass_at_k": 0.608159841553859
+      },
+      {
+        "group": "all",
+        "model_id": "gemma-7b",
+        "n_problems": 128,
+        "truth_pass_at_k": 0.7939368207607218
+      },
+      {
+        "group": "all",
+        "model_id": "llama-3-70b-instruct",
+        "n_problems": 128,
+        "truth_pass_at_k": 0.904947220193212
+      },
+      {
+        "group": "all",
+        "model_id": "llama-3-8b",
+        "n_problems": 128,
+        "truth_pass_at_k": 0.7187302203191237
+      },
+      {
+        "group": "all",
+        "model_id": "llama-3-8b-instruct",
+        "n_problems": 128,
+        "truth_pass_at_k": 0.7979058975545763
+      },
+      {
+        "group": "all",
+        "model_id": "pythia-1.4b",
+        "n_problems": 128,
+        "truth_pass_at_k": 0.3023807475055732
+      },
+      {
+        "group": "all",
+        "model_id": "pythia-12b",
+        "n_problems": 128,
+        "truth_pass_at_k": 0.41402177783150684
+      },
+      {
+        "group": "all",
+        "model_id": "pythia-160m",
+        "n_problems": 128,
+        "truth_pass_at_k": 0.11969037797900761
+      },
+      {
+        "group": "all",
+        "model_id": "pythia-1b",
+        "n_problems": 128,
+        "truth_pass_at_k": 0.22114528772668368
+      },
+      {
+        "group": "all",
+        "model_id": "pythia-2.8b",
+        "n_problems": 128,
+        "truth_pass_at_k": 0.35843193111738747
+      },
+      {
+        "group": "all",
+        "model_id": "pythia-410m",
+        "n_problems": 128,
+        "truth_pass_at_k": 0.18125235286210406
+      },
+      {
+        "group": "all",
+        "model_id": "pythia-6.9b",
+        "n_problems": 128,
+        "truth_pass_at_k": 0.36478019912523363
+      },
+      {
+        "group": "all",
+        "model_id": "pythia-70m",
+        "n_problems": 128,
+        "truth_pass_at_k": 0.026948623972769
+      }
+    ]
+  },
+  "finite_sample": {
+    "pooled_mean_width": 0.7144719406342155,
+    "strat_mean_width": 0.7348517923650015,
+    "width_reduction_frac": -0.02852435564186817,
+    "pooled_coverage": 1.0,
+    "strat_coverage": 1.0,
+    "pooled_infeasible_frac": 0.0,
+    "strat_infeasible_frac": 0.0,
+    "n_unit_reps": 1300,
+    "per_unit": [
+      {
+        "unit": "all/gemma-2b",
+        "pooled_width": 0.8276350161650927,
+        "strat_width": 0.8373430824760582,
+        "pooled_cover": 1.0,
+        "strat_cover": 1.0
+      },
+      {
+        "unit": "all/gemma-7b",
+        "pooled_width": 0.6815348935821848,
+        "strat_width": 0.6922416807749502,
+        "pooled_cover": 1.0,
+        "strat_cover": 1.0
+      },
+      {
+        "unit": "all/llama-3-70b-instruct",
+        "pooled_width": 0.44016563362016425,
+        "strat_width": 0.45193350000506904,
+        "pooled_cover": 1.0,
+        "strat_cover": 1.0
+      },
+      {
+        "unit": "all/llama-3-8b",
+        "pooled_width": 0.7385997656480424,
+        "strat_width": 0.7476316561312987,
+        "pooled_cover": 1.0,
+        "strat_cover": 1.0
+      },
+      {
+        "unit": "all/llama-3-8b-instruct",
+        "pooled_width": 0.608499423766067,
+        "strat_width": 0.6196498618065163,
+        "pooled_cover": 1.0,
+        "strat_cover": 1.0
+      },
+      {
+        "unit": "all/pythia-1.4b",
+        "pooled_width": 0.8024138464401551,
+        "strat_width": 0.8263978947289725,
+        "pooled_cover": 1.0,
+        "strat_cover": 1.0
+      },
+      {
+        "unit": "all/pythia-12b",
+        "pooled_width": 0.8642289560033285,
+        "strat_width": 0.8812067844082314,
+        "pooled_cover": 1.0,
+        "strat_cover": 1.0
+      },
+      {
+        "unit": "all/pythia-160m",
+        "pooled_width": 0.6081356642581387,
+        "strat_width": 0.6446589640414723,
+        "pooled_cover": 1.0,
+        "strat_cover": 1.0
+      },
+      {
+        "unit": "all/pythia-1b",
+        "pooled_width": 0.7717161283433625,
+        "strat_width": 0.7980577821922197,
+        "pooled_cover": 1.0,
+        "strat_cover": 1.0
+      },
+      {
+        "unit": "all/pythia-2.8b",
+        "pooled_width": 0.8529486110651804,
+        "strat_width": 0.8717991162723344,
+        "pooled_cover": 1.0,
+        "strat_cover": 1.0
+      },
+      {
+        "unit": "all/pythia-410m",
+        "pooled_width": 0.7199167170857598,
+        "strat_width": 0.7498235884078339,
+        "pooled_cover": 1.0,
+        "strat_cover": 1.0
+      },
+      {
+        "unit": "all/pythia-6.9b",
+        "pooled_width": 0.852769548378356,
+        "strat_width": 0.8717273732052341,
+        "pooled_cover": 1.0,
+        "strat_cover": 1.0
+      },
+      {
+        "unit": "all/pythia-70m",
+        "pooled_width": 0.5195710238889683,
+        "strat_width": 0.5606020162948299,
+        "pooled_cover": 1.0,
+        "strat_cover": 1.0
+      }
+    ]
+  },
+  "identification_exact": {
+    "pooled_mean_width": 0.20535709070369368,
+    "strat_mean_width": 0.08765878391663132,
+    "width_reduction_frac": 0.5731397264333438,
+    "per_unit": {
+      "all/gemma-2b": {
+        "truth": 0.608159841553859,
+        "pooled_lower": 0.3752681334359913,
+        "pooled_upper": 0.8619973652052086,
+        "pooled_width": 0.48672923176921734,
+        "strat_lower": 0.5511167670518131,
+        "strat_upper": 0.6558526950051234,
+        "strat_width": 0.10473592795331033
+      },
+      "all/gemma-7b": {
+        "truth": 0.7939368207607218,
+        "pooled_lower": 0.553514733507145,
+        "pooled_upper": 0.9753851049618435,
+        "pooled_width": 0.4218703714546985,
+        "strat_lower": 0.7188238291092189,
+        "strat_upper": 0.83346045943968,
+        "strat_width": 0.11463663033046101
+      },
+      "all/llama-3-70b-instruct": {
+        "truth": 0.904947220193212,
+        "pooled_lower": 0.7367442433210185,
+        "pooled_upper": 0.9965425958420708,
+        "pooled_width": 0.2597983525210523,
+        "strat_lower": 0.7860164772385978,
+        "strat_upper": 0.9733538882165034,
+        "strat_width": 0.18733741097790557
+      },
+      "all/llama-3-8b": {
+        "truth": 0.7187302203191237,
+        "pooled_lower": 0.47747500630754824,
+        "pooled_upper": 0.9367248451643018,
+        "pooled_width": 0.4592498388567535,
+        "strat_lower": 0.6702243324734417,
+        "strat_upper": 0.7515544001140211,
+        "strat_width": 0.08133006764057937
+      },
+      "all/llama-3-8b-instruct": {
+        "truth": 0.7979058975545763,
+        "pooled_lower": 0.6039803315925194,
+        "pooled_upper": 0.9875252579229302,
+        "pooled_width": 0.3835449263304108,
+        "strat_lower": 0.7295822265558273,
+        "strat_upper": 0.8177813268899907,
+        "strat_width": 0.08819910033416345
+      },
+      "all/pythia-1.4b": {
+        "truth": 0.3023807475055732,
+        "pooled_lower": 0.2701837195843291,
+        "pooled_upper": 0.3760892600440676,
+        "pooled_width": 0.10590554045973855,
+        "strat_lower": 0.28870863624549076,
+        "strat_upper": 0.340269813450624,
+        "strat_width": 0.05156117720513326
+      },
+      "all/pythia-12b": {
+        "truth": 0.41402177783150684,
+        "pooled_lower": 0.36738659131875817,
+        "pooled_upper": 0.514491618979884,
+        "pooled_width": 0.14710502766112588,
+        "strat_lower": 0.3897810440368318,
+        "strat_upper": 0.46514896519364896,
+        "strat_width": 0.07536792115681717
+      },
+      "all/pythia-160m": {
+        "truth": 0.11969037797900761,
+        "pooled_lower": 0.11933047229263816,
+        "pooled_upper": 0.12080068216710915,
+        "pooled_width": 0.0014702098744709957,
+        "strat_lower": 0.11914140508510765,
+        "strat_upper": 0.11989579209624962,
+        "strat_width": 0.0007543870111419715
+      },
+      "all/pythia-1b": {
+        "truth": 0.22114528772668368,
+        "pooled_lower": 0.21072653859418378,
+        "pooled_upper": 0.25244242771643266,
+        "pooled_width": 0.041715889122248884,
+        "strat_lower": 0.21581384324704958,
+        "strat_upper": 0.2363583319975642,
+        "strat_width": 0.020544488750514622
+      },
+      "all/pythia-2.8b": {
+        "truth": 0.35843193111738747,
+        "pooled_lower": 0.2900388129711293,
+        "pooled_upper": 0.4811695275485516,
+        "pooled_width": 0.19113071457742226,
+        "strat_lower": 0.32839906845450645,
+        "strat_upper": 0.4157719415887067,
+        "strat_width": 0.08737287313420022
+      },
+      "all/pythia-410m": {
+        "truth": 0.18125235286210406,
+        "pooled_lower": 0.17816120241762678,
+        "pooled_upper": 0.1959586920885258,
+        "pooled_width": 0.017797489670899003,
+        "strat_lower": 0.17960978633306607,
+        "strat_upper": 0.19047615811651078,
+        "strat_width": 0.010866371783444712
+      },
+      "all/pythia-6.9b": {
+        "truth": 0.36478019912523363,
+        "pooled_lower": 0.31369827423895336,
+        "pooled_upper": 0.4667720210719275,
+        "pooled_width": 0.15307374683297414,
+        "strat_lower": 0.34172519448980165,
+        "strat_upper": 0.40843825485272933,
+        "strat_width": 0.06671306036292768
+      },
+      "all/pythia-70m": {
+        "truth": 0.026948623972769,
+        "pooled_lower": 0.026858958642567266,
+        "pooled_upper": 0.027109798659572748,
+        "pooled_width": 0.00025084001700548253,
+        "strat_lower": 0.02377889656865992,
+        "strat_upper": 0.27392367084426755,
+        "strat_width": 0.25014477427560766
+      }
+    }
+  },
+  "gate3c": {
+    "criterion": "IRT-stratified Pass@64 bounds narrow mean width by >= 20% with empirical coverage >= 95%",
+    "finite_sample_width_reduction": -0.02852435564186817,
+    "finite_sample_strat_coverage": 1.0,
+    "finite_sample_pass": false,
+    "identification_width_reduction": 0.5731397264333438,
+    "identification_pass": true
+  }
+}

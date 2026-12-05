@@ -1,0 +1,29 @@
+{
+  "gate3a": {
+    "pass": true
+  },
+  "gate3b": {
+    "criterion": "design saves >= 30% vs 89x5 at 80% A/B power (5-point delta, estimand-preserving random-subset design) OR at Kendall tau >= 0.90",
+    "note_tau": "random task order saves almost as much as IRT selection; the tau saving comes from fewer trials per task",
+    "ab_power_median_saving_primary_random": 0.0449438202247191,
+    "ab_power_median_saving_targeted": 0.8597362651689593,
+    "tau_best_saving": 0.6868430350713184,
+    "tau_saving_by_rule": {
+      "random": 0.6860549673613716,
+      "ndzomga_30_70": null,
+      "irt_info_per_dollar": 0.6868430350713184
+    },
+    "pass_ab": false,
+    "pass_tau": true,
+    "pass": true
+  },
+  "gate3c": {
+    "criterion": "IRT-stratified Pass@64 bounds narrow mean width by >= 20% with empirical coverage >= 95%",
+    "finite_sample_width_reduction": -0.02852435564186817,
+    "finite_sample_strat_coverage": 1.0,
+    "finite_sample_pass": false,
+    "identification_width_reduction": 0.5731397264333438,
+    "identification_pass": true
+  },
+  "quick_mode": false
+}

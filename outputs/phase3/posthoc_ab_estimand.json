@@ -1,0 +1,946 @@
+{
+  "status": "post hoc (exploratory); not in the pre-analysis plan",
+  "question": "Does the planner's analytic power match bootstrap power on real agent pairs when both use the same task-resampling model?",
+  "configs": {
+    "shipped_mismatched": {
+      "bootstrap_task_sampling": "with_replacement",
+      "analytic_population": "finite",
+      "matched": false,
+      "n_points": 2100,
+      "mean_abs_error": 0.14279351808129914,
+      "mean_signed_error": 0.14236585127734142,
+      "corr": 0.8683197491681827,
+      "mae_89x5": 0.37490030265012,
+      "mean_signed_error_89x5": 0.37490030265012,
+      "median_analytic_89x5": 0.6602570548868025,
+      "median_empirical_89x5": 0.29166666666666663,
+      "frac_pairs_empirical_89x5_power_ge_80": 0.0,
+      "frac_pairs_analytic_89x5_power_ge_80": 0.2833333333333333,
+      "by_pair_type": {
+        "disjoint": {
+          "n_pairs": 46,
+          "n_points": 1610,
+          "mean_abs_error": 0.1510649971559097,
+          "mean_signed_error": 0.15079612739729306,
+          "corr": 0.8705843623421604,
+          "mae_89x5": 0.39071050447777034,
+          "mean_signed_error_89x5": 0.39071050447777034,
+          "median_analytic_89x5": 0.7192602550195027,
+          "median_empirical_89x5": 0.29666666666666663,
+          "frac_pairs_empirical_89x5_power_ge_80": 0.0,
+          "frac_pairs_analytic_89x5_power_ge_80": 0.34782608695652173
+        },
+        "same_harness": {
+          "n_pairs": 8,
+          "n_points": 280,
+          "mean_abs_error": 0.12503155088199006,
+          "mean_signed_error": 0.1249025157329106,
+          "corr": 0.8770786975058815,
+          "mae_89x5": 0.3497683195126591,
+          "mean_signed_error_89x5": 0.3497683195126591,
+          "median_analytic_89x5": 0.5981498282678681,
+          "median_empirical_89x5": 0.23,
+          "frac_pairs_empirical_89x5_power_ge_80": 0.0,
+          "frac_pairs_analytic_89x5_power_ge_80": 0.0
+        },
+        "same_model": {
+          "n_pairs": 6,
+          "n_points": 210,
+          "mean_abs_error": 0.1030614681083637,
+          "mean_signed_error": 0.10101818175028666,
+          "corr": 0.8972187245293307,
+          "mae_89x5": 0.28719806615474863,
+          "mean_signed_error_89x5": 0.28719806615474863,
+          "median_analytic_89x5": 0.5758409030947345,
+          "median_empirical_89x5": 0.33166666666666667,
+          "frac_pairs_empirical_89x5_power_ge_80": 0.0,
+          "frac_pairs_analytic_89x5_power_ge_80": 0.16666666666666666
+        }
+      },
+      "by_design_mean_signed_error": {
+        "10x1": 0.042904991336945024,
+        "10x2": 0.05995626672946698,
+        "10x3": 0.06841605581522718,
+        "10x4": 0.07927430471950493,
+        "10x5": 0.09089852712281028,
+        "20x1": 0.027652583514643583,
+        "20x2": 0.051967801492629216,
+        "20x3": 0.0752255413499317,
+        "20x4": 0.09820213132574517,
+        "20x5": 0.1261872383859773,
+        "30x1": 0.03253600614468634,
+        "30x2": 0.06271030988037427,
+        "30x3": 0.10192577226643693,
+        "30x4": 0.1383851994243834,
+        "30x5": 0.17538646931940466,
+        "45x1": 0.04312774898411017,
+        "45x2": 0.08578930848215492,
+        "45x3": 0.14029965009983494,
+        "45x4": 0.19582266614044835,
+        "45x5": 0.2445018054639574,
+        "60x1": 0.04805248916897208,
+        "60x2": 0.11112306317734204,
+        "60x3": 0.18379734111896628,
+        "60x4": 0.24626370970029532,
+        "60x5": 0.3029727254065808,
+        "75x1": 0.04330502359395637,
+        "75x2": 0.13299152941025125,
+        "75x3": 0.22217344064400882,
+        "75x4": 0.28572101425723073,
+        "75x5": 0.33630834399200815,
+        "89x1": 0.04955272862850372,
+        "89x2": 0.14752044081376614,
+        "89x3": 0.2419748532917102,
+        "89x4": 0.31497741085456543,
+        "89x5": 0.3749003026501199
+      }
+    },
+    "matched_fixed_benchmark": {
+      "bootstrap_task_sampling": "without_replacement",
+      "analytic_population": "finite_fixed_cells",
+      "matched": true,
+      "n_points": 2100,
+      "mean_abs_error": 0.190443771178968,
+      "mean_signed_error": 0.19043782460335879,
+      "corr": 0.6762049194332805,
+      "mae_89x5": 0.5251816496950217,
+      "mean_signed_error_89x5": 0.5251816496950217,
+      "median_analytic_89x5": 0.7093977049427529,
+      "median_empirical_89x5": 0.08499999999999999,
+      "frac_pairs_empirical_89x5_power_ge_80": 0.0,
+      "frac_pairs_analytic_89x5_power_ge_80": 0.31666666666666665,
+      "by_pair_type": {
+        "disjoint": {
+          "n_pairs": 46,
+          "n_points": 1610,
+          "mean_abs_error": 0.20069111629892458,
+          "mean_signed_error": 0.20068335989595604,
+          "corr": 0.6650039318583294,
+          "mae_89x5": 0.5485241650805566,
+          "mean_signed_error_89x5": 0.5485241650805566,
+          "median_analytic_89x5": 0.7493216570869319,
+          "median_empirical_89x5": 0.07166666666666666,
+          "frac_pairs_empirical_89x5_power_ge_80": 0.0,
+          "frac_pairs_analytic_89x5_power_ge_80": 0.3695652173913043
+        },
+        "same_harness": {
+          "n_pairs": 8,
+          "n_points": 280,
+          "mean_abs_error": 0.16641488435592586,
+          "mean_signed_error": 0.16641488435592586,
+          "corr": 0.6630108021292513,
+          "mae_89x5": 0.4946996559395346,
+          "mean_signed_error_89x5": 0.4946996559395346,
+          "median_analytic_89x5": 0.6020699078822942,
+          "median_empirical_89x5": 0.08833333333333335,
+          "frac_pairs_empirical_89x5_power_ge_80": 0.0,
+          "frac_pairs_analytic_89x5_power_ge_80": 0.125
+        },
+        "same_model": {
+          "n_pairs": 6,
+          "n_points": 210,
+          "mean_abs_error": 0.14391930769002356,
+          "mean_signed_error": 0.14391930769002356,
+          "corr": 0.8516343044806248,
+          "mae_89x5": 0.3868650234132369,
+          "mean_signed_error_89x5": 0.3868650234132369,
+          "median_analytic_89x5": 0.579027831031581,
+          "median_empirical_89x5": 0.27,
+          "frac_pairs_empirical_89x5_power_ge_80": 0.0,
+          "frac_pairs_analytic_89x5_power_ge_80": 0.16666666666666666
+        }
+      },
+      "by_design_mean_signed_error": {
+        "10x1": 0.04631057556808708,
+        "10x2": 0.0626707655732852,
+        "10x3": 0.07220407175259543,
+        "10x4": 0.07950472454857743,
+        "10x5": 0.09349187918143596,
+        "20x1": 0.036592108695051626,
+        "20x2": 0.059628048855655175,
+        "20x3": 0.08809254796022027,
+        "20x4": 0.11124947135015578,
+        "20x5": 0.1419272839872112,
+        "30x1": 0.04644645646115121,
+        "30x2": 0.08462668653240786,
+        "30x3": 0.12567164746841067,
+        "30x4": 0.16867940908168905,
+        "30x5": 0.20227255758856674,
+        "45x1": 0.0664287484162676,
+        "45x2": 0.11913143203574798,
+        "45x3": 0.18326632886619879,
+        "45x4": 0.24792174553696558,
+        "45x5": 0.2968397681481371,
+        "60x1": 0.0783685743116619,
+        "60x2": 0.16813736623337816,
+        "60x3": 0.24500970230355715,
+        "60x4": 0.32617494015888765,
+        "60x5": 0.38296980188422686,
+        "75x1": 0.09149515442205162,
+        "75x2": 0.20771303483892264,
+        "75x3": 0.30507886083235125,
+        "75x4": 0.3839901255616808,
+        "75x5": 0.45279515323577296,
+        "89x1": 0.10381041830094713,
+        "89x2": 0.247046896137867,
+        "89x3": 0.36174967170807437,
+        "89x4": 0.4528462538853381,
+        "89x5": 0.5251816496950217
+      }
+    },
+    "matched_superpopulation": {
+      "bootstrap_task_sampling": "with_replacement",
+      "analytic_population": "infinite",
+      "matched": true,
+      "n_points": 2100,
+      "mean_abs_error": 0.14312892906076857,
+      "mean_signed_error": 0.14273820712311547,
+      "corr": 0.8680672490175397,
+      "mae_89x5": 0.36923472043244865,
+      "mean_signed_error_89x5": 0.36923472043244865,
+      "median_analytic_89x5": 0.6509417377383573,
+      "median_empirical_89x5": 0.29166666666666663,
+      "frac_pairs_empirical_89x5_power_ge_80": 0.0,
+      "frac_pairs_analytic_89x5_power_ge_80": 0.23333333333333334,
+      "by_pair_type": {
+        "disjoint": {
+          "n_pairs": 46,
+          "n_points": 1610,
+          "mean_abs_error": 0.15125757139076265,
+          "mean_signed_error": 0.15101525588406964,
+          "corr": 0.8701522359088948,
+          "mae_89x5": 0.3848055761473045,
+          "mean_signed_error_89x5": 0.3848055761473045,
+          "median_analytic_89x5": 0.7146396737509457,
+          "median_empirical_89x5": 0.29666666666666663,
+          "frac_pairs_empirical_89x5_power_ge_80": 0.0,
+          "frac_pairs_analytic_89x5_power_ge_80": 0.2826086956521739
+        },
+        "same_harness": {
+          "n_pairs": 8,
+          "n_points": 280,
+          "mean_abs_error": 0.1259726709960287,
+          "mean_signed_error": 0.12585216020480183,
+          "corr": 0.8761556580940393,
+          "mae_89x5": 0.34458240792741135,
+          "mean_signed_error_89x5": 0.34458240792741135,
+          "median_analytic_89x5": 0.5964042454111353,
+          "median_empirical_89x5": 0.23,
+          "frac_pairs_empirical_89x5_power_ge_80": 0.0,
+          "frac_pairs_analytic_89x5_power_ge_80": 0.0
+        },
+        "same_model": {
+          "n_pairs": 6,
+          "n_points": 210,
+          "mean_abs_error": 0.10368434861713394,
+          "mean_signed_error": 0.1017955625135517,
+          "corr": 0.8981060552945396,
+          "mae_89x5": 0.28272790995860364,
+          "mean_signed_error_89x5": 0.28272790995860364,
+          "median_analytic_89x5": 0.573688669303397,
+          "median_empirical_89x5": 0.33166666666666667,
+          "frac_pairs_empirical_89x5_power_ge_80": 0.0,
+          "frac_pairs_analytic_89x5_power_ge_80": 0.16666666666666666
+        }
+      },
+      "by_design_mean_signed_error": {
+        "10x1": 0.04315018114705798,
+        "10x2": 0.06041665993436621,
+        "10x3": 0.06906769425999526,
+        "10x4": 0.08009488004996741,
+        "10x5": 0.09186747769601458,
+        "20x1": 0.028161010496907325,
+        "20x2": 0.05289951661544471,
+        "20x3": 0.07648403974875038,
+        "20x4": 0.09969570169389302,
+        "20x5": 0.12783566801970686,
+        "30x1": 0.033304986698577996,
+        "30x2": 0.06403609341758877,
+        "30x3": 0.10356548946307217,
+        "30x4": 0.1401297361374622,
+        "30x5": 0.17707293917900682,
+        "45x1": 0.04424777466009779,
+        "45x2": 0.0874513015407003,
+        "45x3": 0.1419394886077626,
+        "45x4": 0.19704669940906364,
+        "45x5": 0.2450722826117988,
+        "60x1": 0.049442154081991034,
+        "60x2": 0.11275703054707752,
+        "60x3": 0.184776208183312,
+        "60x4": 0.24611860784298195,
+        "60x5": 0.3015353001610555,
+        "75x1": 0.04485956018791847,
+        "75x2": 0.134243654108107,
+        "75x3": 0.22199649352853307,
+        "75x4": 0.28375356126335166,
+        "75x5": 0.3326013494535269,
+        "89x1": 0.051157089973723494,
+        "89x2": 0.14814790998247704,
+        "89x3": 0.24045721693901906,
+        "89x4": 0.3112167712362833,
+        "89x5": 0.36923472043244865
+      }
+    }
+  },
+  "variance_diagnostic": {
+    "what": "Per pair, the across-task variance of the 5-trial paired difference d_i on the real data vs the planner's variance S_eff^2 + mean var_g + mean noise / 5 for the same pair (t-test scale).",
+    "median_sd_ratio_empirical_over_analytic": 1.5577465458007533,
+    "iqr_sd_ratio": [
+      1.4629692117736781,
+      1.7234874723022138
+    ],
+    "median_empirical_gain_spread": 0.07609295199182839,
+    "median_analytic_gain_spread": 0.006322214203136975,
+    "median_sd_ratio_by_pair_type": {
+      "disjoint": 1.6177437080224117,
+      "same_harness": 1.4285935265112943,
+      "same_model": 1.2335406337773718
+    },
+    "per_pair": [
+      {
+        "pair": "claude-haiku-4.5|goose vs claude-sonnet-4.5|claude-code",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.11475995914198163,
+        "analytic_var_d_k5": 0.038227286207067696,
+        "empirical_gain_spread": 0.07520939734422882,
+        "analytic_gain_spread": 0.0034409855243061603
+      },
+      {
+        "pair": "minimax-m2.1|terminus-2 vs claude-haiku-4.5|goose",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.07326864147088867,
+        "analytic_var_d_k5": 0.047054435206559046,
+        "empirical_gain_spread": 0.034392236976506646,
+        "analytic_gain_spread": 0.007051325685228348
+      },
+      {
+        "pair": "claude-haiku-4.5|mini-swe-agent vs claude-opus-4.1|claude-code",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.10886618998978549,
+        "analytic_var_d_k5": 0.036448555912254293,
+        "empirical_gain_spread": 0.07538304392236976,
+        "analytic_gain_spread": 0.004842434662860134
+      },
+      {
+        "pair": "claude-haiku-4.5|mini-swe-agent vs glm-4.7|terminus-2",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.1220326864147089,
+        "analytic_var_d_k5": 0.03506836121060061,
+        "empirical_gain_spread": 0.09057201225740552,
+        "analytic_gain_spread": 0.003545247161361662
+      },
+      {
+        "pair": "claude-haiku-4.5|mini-swe-agent vs gpt-5|mini-swe-agent",
+        "pair_type": "same_harness",
+        "empirical_var_d_k5": 0.15315628192032688,
+        "analytic_var_d_k5": 0.036147552519368464,
+        "empirical_gain_spread": 0.11899897854954036,
+        "analytic_gain_spread": 0.004554644619340027
+      },
+      {
+        "pair": "qwen3-coder-480b-a35b|openhands vs claude-haiku-4.5|mini-swe-agent",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.10224719101123597,
+        "analytic_var_d_k5": 0.03777468717296401,
+        "empirical_gain_spread": 0.07213483146067418,
+        "analytic_gain_spread": 0.004308853120005068
+      },
+      {
+        "pair": "gpt-5-nano|mini-swe-agent vs claude-haiku-4.5|openhands",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.059182839632277835,
+        "analytic_var_d_k5": 0.03392468043818132,
+        "empirical_gain_spread": 0.03334014300306436,
+        "analytic_gain_spread": 0.014020323907126559
+      },
+      {
+        "pair": "claude-haiku-4.5|terminus-2 vs claude-opus-4.1|claude-code",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.09764044943820224,
+        "analytic_var_d_k5": 0.04259159517588741,
+        "empirical_gain_spread": 0.0598876404494382,
+        "analytic_gain_spread": 0.0064337605792007795
+      },
+      {
+        "pair": "claude-haiku-4.5|terminus-2 vs claude-opus-4.1|mini-swe-agent",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.06463738508682328,
+        "analytic_var_d_k5": 0.044131416291219916,
+        "empirical_gain_spread": 0.031154239019407545,
+        "analytic_gain_spread": 0.007896689138288986
+      },
+      {
+        "pair": "qwen3-coder-480b-a35b|terminus-2 vs claude-haiku-4.5|terminus-2",
+        "pair_type": "same_harness",
+        "empirical_var_d_k5": 0.03834525025536262,
+        "analytic_var_d_k5": 0.03572986121059202,
+        "empirical_gain_spread": 0.0003677221654749749,
+        "analytic_gain_spread": 0.0041535464403509555
+      },
+      {
+        "pair": "claude-opus-4.1|claude-code vs claude-sonnet-4.5|claude-code",
+        "pair_type": "same_harness",
+        "empirical_var_d_k5": 0.07092951991828397,
+        "analytic_var_d_k5": 0.040262855665392214,
+        "empirical_gain_spread": 0.031828396322778355,
+        "analytic_gain_spread": 0.004924729568267963
+      },
+      {
+        "pair": "claude-opus-4.1|terminus-2 vs gpt-5-codex|codex",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.12524004085801838,
+        "analytic_var_d_k5": 0.042583493709529435,
+        "empirical_gain_spread": 0.09175689479060264,
+        "analytic_gain_spread": 0.005887455860636057
+      },
+      {
+        "pair": "claude-opus-4.5|claude-code vs claude-opus-4.6|claude-code",
+        "pair_type": "same_harness",
+        "empirical_var_d_k5": 0.07563840653728295,
+        "analytic_var_d_k5": 0.040974374829605115,
+        "empirical_gain_spread": 0.04125638406537283,
+        "analytic_gain_spread": 0.00782329331286899
+      },
+      {
+        "pair": "gemini-3-pro-preview|terminus-2 vs claude-opus-4.5|droid",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.10781409601634319,
+        "analytic_var_d_k5": 0.04426007105262889,
+        "empirical_gain_spread": 0.076802860061287,
+        "analytic_gain_spread": 0.006843127298340592
+      },
+      {
+        "pair": "claude-opus-4.5|letta-code vs claude-opus-4.6|terminus-2",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.11170582226762002,
+        "analytic_var_d_k5": 0.04170525724169703,
+        "empirical_gain_spread": 0.08181818181818182,
+        "analytic_gain_spread": 0.0037387748472302966
+      },
+      {
+        "pair": "claude-opus-4.5|letta-code vs gemini-3-pro-preview|opensage",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.130367722165475,
+        "analytic_var_d_k5": 0.04520440051841146,
+        "empirical_gain_spread": 0.10699693564862106,
+        "analytic_gain_spread": 0.00744171409527432
+      },
+      {
+        "pair": "claude-opus-4.5|terminus-2 vs gemini-3-pro-preview|droid",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.10203268641470889,
+        "analytic_var_d_k5": 0.0433446784596238,
+        "empirical_gain_spread": 0.06922369765066394,
+        "analytic_gain_spread": 0.003237733525961053
+      },
+      {
+        "pair": "claude-opus-4.6|claude-code vs gpt-5.2|codex",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.13661899897854954,
+        "analytic_var_d_k5": 0.046461919388327166,
+        "empirical_gain_spread": 0.09616956077630234,
+        "analytic_gain_spread": 0.005225428438458439
+      },
+      {
+        "pair": "claude-opus-4.6|claude-code vs gpt-5.2|droid",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.12100102145045964,
+        "analytic_var_d_k5": 0.05005742488631568,
+        "empirical_gain_spread": 0.08369765066394279,
+        "analytic_gain_spread": 0.009031100591862034
+      },
+      {
+        "pair": "claude-opus-4.6|droid vs gemini-3.1-pro-preview|ante",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.1407967313585291,
+        "analytic_var_d_k5": 0.03917163426623803,
+        "empirical_gain_spread": 0.10866189989785495,
+        "analytic_gain_spread": 0.004112196118501967
+      },
+      {
+        "pair": "gpt-5.2|droid vs claude-opus-4.6|droid",
+        "pair_type": "same_harness",
+        "empirical_var_d_k5": 0.13480081716036774,
+        "analytic_var_d_k5": 0.048253795846761594,
+        "empirical_gain_spread": 0.10289070480081718,
+        "analytic_gain_spread": 0.0061110556450967215
+      },
+      {
+        "pair": "claude-opus-4.6|judy vs gpt-5.3-codex|droid",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.09887640449438201,
+        "analytic_var_d_k5": 0.053064710742733744,
+        "empirical_gain_spread": 0.07146067415730335,
+        "analytic_gain_spread": 0.006682194162516648
+      },
+      {
+        "pair": "claude-opus-4.6|maya vs gpt-5.3-codex|droid",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.11433094994892751,
+        "analytic_var_d_k5": 0.04967394620433566,
+        "empirical_gain_spread": 0.09275791624106233,
+        "analytic_gain_spread": 0.04112602364091345
+      },
+      {
+        "pair": "claude-sonnet-4.5|claude-code vs claude-sonnet-4.5|terminus-2",
+        "pair_type": "same_model",
+        "empirical_var_d_k5": 0.12443309499489276,
+        "analytic_var_d_k5": 0.03327983629253524,
+        "empirical_gain_spread": 0.08645556690500511,
+        "analytic_gain_spread": 0.0046336131210003295
+      },
+      {
+        "pair": "claude-sonnet-4.5|claude-code vs gpt-5-codex|codex",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.11795709908069459,
+        "analytic_var_d_k5": 0.03462583721801607,
+        "empirical_gain_spread": 0.08020429009193054,
+        "analytic_gain_spread": 0.005973674420875279
+      },
+      {
+        "pair": "claude-sonnet-4.5|goose vs gemini-3-flash-preview|gemini-cli",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.15133810010214505,
+        "analytic_var_d_k5": 0.032224832829911704,
+        "empirical_gain_spread": 0.11448416751787538,
+        "analytic_gain_spread": 0.005768163545713004
+      },
+      {
+        "pair": "claude-sonnet-4.5|goose vs gpt-5|codex",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.13180796731358527,
+        "analytic_var_d_k5": 0.035391813241754874,
+        "empirical_gain_spread": 0.09675178753830437,
+        "analytic_gain_spread": 0.009147539117583814
+      },
+      {
+        "pair": "gpt-5.1-codex|terminus-2 vs claude-sonnet-4.5|goose",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.10417773237997957,
+        "analytic_var_d_k5": 0.055604759799636805,
+        "empirical_gain_spread": 0.06440245148110316,
+        "analytic_gain_spread": 0.0063207055998192475
+      },
+      {
+        "pair": "claude-sonnet-4.5|maya vs gemini-3-flash-preview|gemini-cli",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.34092951991828396,
+        "analytic_var_d_k5": 0.03431438437786558,
+        "empirical_gain_spread": 0.3195812053115424,
+        "analytic_gain_spread": 0.012693231172242143
+      },
+      {
+        "pair": "claude-sonnet-4.5|maya vs gpt-5|codex",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.34673135852911136,
+        "analytic_var_d_k5": 0.04159903132118843,
+        "empirical_gain_spread": 0.3271807967313585,
+        "analytic_gain_spread": 0.020071960158579167
+      },
+      {
+        "pair": "claude-sonnet-4.5|mini-swe-agent vs gpt-5|codex",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.13706843718079675,
+        "analytic_var_d_k5": 0.039678449629296855,
+        "empirical_gain_spread": 0.09909090909090912,
+        "analytic_gain_spread": 0.011887343225906299
+      },
+      {
+        "pair": "claude-sonnet-4.5|openhands vs gpt-5|codex",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.11888661899897857,
+        "analytic_var_d_k5": 0.04494853678146053,
+        "empirical_gain_spread": 0.08135852911133812,
+        "analytic_gain_spread": 0.009383183054727795
+      },
+      {
+        "pair": "claude-sonnet-4.5|terminus-2 vs gpt-5|codex",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.1330949948927477,
+        "analytic_var_d_k5": 0.045042017693087265,
+        "empirical_gain_spread": 0.09579162410623085,
+        "analytic_gain_spread": 0.008148302089040368
+      },
+      {
+        "pair": "gemini-2.5-flash|gemini-cli vs gpt-5-mini|mini-swe-agent",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.10281920326864148,
+        "analytic_var_d_k5": 0.03821850625704143,
+        "empirical_gain_spread": 0.07495403472931564,
+        "analytic_gain_spread": 0.009379230824777495
+      },
+      {
+        "pair": "gemini-2.5-flash|openhands vs gpt-5-nano|spoox-o-m",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.0770582226762002,
+        "analytic_var_d_k5": 0.033681628402463436,
+        "empirical_gain_spread": 0.04559754851889684,
+        "analytic_gain_spread": 0.006567111557487406
+      },
+      {
+        "pair": "gemini-2.5-flash|openhands vs grok-4|terminus-2",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.08449438202247193,
+        "analytic_var_d_k5": 0.03659148479125229,
+        "empirical_gain_spread": 0.05168539325842699,
+        "analytic_gain_spread": 0.009244657819767391
+      },
+      {
+        "pair": "gemini-2.5-pro|gemini-cli vs gemini-2.5-pro|mini-swe-agent",
+        "pair_type": "same_model",
+        "empirical_var_d_k5": 0.0926762002042901,
+        "analytic_var_d_k5": 0.04258849251946115,
+        "empirical_gain_spread": 0.058968335035750774,
+        "analytic_gain_spread": 0.00784792304966054
+      },
+      {
+        "pair": "gemini-2.5-pro|gemini-cli vs grok-4|terminus-2",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.08625127681307457,
+        "analytic_var_d_k5": 0.037726253870351584,
+        "empirical_gain_spread": 0.04804902962206333,
+        "analytic_gain_spread": 0.003579065105770941
+      },
+      {
+        "pair": "grok-code-fast-1|terminus-2 vs gemini-2.5-pro|gemini-cli",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.07593462717058225,
+        "analytic_var_d_k5": 0.03353048267794627,
+        "empirical_gain_spread": 0.04222676200204292,
+        "analytic_gain_spread": 0.006323722806454702
+      },
+      {
+        "pair": "gemini-2.5-pro|mini-swe-agent vs minimax-m2.1|terminus-2",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.12808988764044946,
+        "analytic_var_d_k5": 0.038877985993699425,
+        "empirical_gain_spread": 0.09348314606741576,
+        "analytic_gain_spread": 0.003049251920081957
+      },
+      {
+        "pair": "kimi-k2-instruct-0905|terminus-2 vs gemini-2.5-pro|terminus-2",
+        "pair_type": "same_harness",
+        "empirical_var_d_k5": 0.08704800817160371,
+        "analytic_var_d_k5": 0.036508132922587325,
+        "empirical_gain_spread": 0.05064351378958124,
+        "analytic_gain_spread": 0.004839979412684483
+      },
+      {
+        "pair": "gpt-5-codex|terminus-2 vs gemini-3-flash-preview|gemini-cli",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.14198161389172628,
+        "analytic_var_d_k5": 0.05483213019125247,
+        "empirical_gain_spread": 0.10175689479060268,
+        "analytic_gain_spread": 0.003913284669861016
+      },
+      {
+        "pair": "gemini-3-flash-preview|gemini-cli vs gpt-5.1-codex|letta-code",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.11764044943820223,
+        "analytic_var_d_k5": 0.050919456230190924,
+        "empirical_gain_spread": 0.07764044943820224,
+        "analytic_gain_spread": 0.005764288150321383
+      },
+      {
+        "pair": "gpt-5.1-codex|codex vs gemini-3-pro-preview|codebrain-1",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.12522982635342186,
+        "analytic_var_d_k5": 0.048895202094670936,
+        "empirical_gain_spread": 0.08949948927477017,
+        "analytic_gain_spread": 0.003987167998473752
+      },
+      {
+        "pair": "gemini-3-pro-preview|letta-code vs gpt-5.2|codex",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.1291828396322778,
+        "analytic_var_d_k5": 0.04097056483830741,
+        "empirical_gain_spread": 0.08783452502553624,
+        "analytic_gain_spread": 0.01067568019301745
+      },
+      {
+        "pair": "gemini-3-pro-preview|opensage vs gpt-5.3-codex|spoox-o-m",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.16326864147088865,
+        "analytic_var_d_k5": 0.03863078066435299,
+        "empirical_gain_spread": 0.13899897854954035,
+        "analytic_gain_spread": 0.01077184915493309
+      },
+      {
+        "pair": "gpt-5.1-codex|letta-code vs gemini-3-pro-preview|terminus-2",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.11475995914198163,
+        "analytic_var_d_k5": 0.05020986890783608,
+        "empirical_gain_spread": 0.0819509703779367,
+        "analytic_gain_spread": 0.002773517289448775
+      },
+      {
+        "pair": "gpt-5.3-codex|spoox-o-m vs gemini-3.1-pro-preview|forge",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.16191011235955058,
+        "analytic_var_d_k5": 0.06258519711687525,
+        "empirical_gain_spread": 0.13988764044943822,
+        "analytic_gain_spread": 0.01101976932740063
+      },
+      {
+        "pair": "kimi-k2-instruct-0905|openhands vs glm-4.7|terminus-2",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.11145045965270685,
+        "analytic_var_d_k5": 0.04211263929701933,
+        "empirical_gain_spread": 0.07774259448416752,
+        "analytic_gain_spread": 0.00724019892401691
+      },
+      {
+        "pair": "grok-4|openhands vs gpt-5|mini-swe-agent",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.12085801838610831,
+        "analytic_var_d_k5": 0.052191488203380376,
+        "empirical_gain_spread": 0.07973442288049033,
+        "analytic_gain_spread": 0.006460896109233806
+      },
+      {
+        "pair": "gpt-5-mini|codex vs gpt-5.1-codex|terminus-2",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.08836567926455567,
+        "analytic_var_d_k5": 0.04343059018787291,
+        "empirical_gain_spread": 0.04364657814096016,
+        "analytic_gain_spread": 0.006146877525186524
+      },
+      {
+        "pair": "gpt-5-nano|mini-swe-agent vs gpt-5-nano|codex",
+        "pair_type": "same_model",
+        "empirical_var_d_k5": 0.044320735444330954,
+        "analytic_var_d_k5": 0.026477812347192882,
+        "empirical_gain_spread": 0.023871297242083762,
+        "analytic_gain_spread": 0.006864841335182277
+      },
+      {
+        "pair": "gpt-oss-20b|mini-swe-agent vs gpt-5-nano|mini-swe-agent",
+        "pair_type": "same_harness",
+        "empirical_var_d_k5": 0.027783452502553638,
+        "analytic_var_d_k5": 0.018515430840845663,
+        "empirical_gain_spread": 0.014974463738508692,
+        "analytic_gain_spread": 0.008322248952287625
+      },
+      {
+        "pair": "gpt-5.1-codex|codex vs gpt-5.2|codex",
+        "pair_type": "same_harness",
+        "empirical_var_d_k5": 0.1113891726251277,
+        "analytic_var_d_k5": 0.04960454487883975,
+        "empirical_gain_spread": 0.07049029622063331,
+        "analytic_gain_spread": 0.004793299231297062
+      },
+      {
+        "pair": "gpt-5.2|droid vs gpt-5.3-codex|codebrain-1",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.09705822267620022,
+        "analytic_var_d_k5": 0.04921740495613596,
+        "empirical_gain_spread": 0.06402451481103169,
+        "analytic_gain_spread": 0.007097120414974017
+      },
+      {
+        "pair": "gpt-5.3-codex|codebrain-1 vs gpt-5.3-codex|mux",
+        "pair_type": "same_model",
+        "empirical_var_d_k5": 0.045883554647599585,
+        "analytic_var_d_k5": 0.03707126333535101,
+        "empirical_gain_spread": 0.01599591419816138,
+        "analytic_gain_spread": 0.005787729668972804
+      },
+      {
+        "pair": "gpt-5.3-codex|terminus-2 vs gpt-5.3-codex|codebrain-1",
+        "pair_type": "same_model",
+        "empirical_var_d_k5": 0.07089887640449438,
+        "analytic_var_d_k5": 0.05804384113500795,
+        "empirical_gain_spread": 0.03853932584269663,
+        "analytic_gain_spread": 0.0069245332982065914
+      },
+      {
+        "pair": "gpt-5.3-codex|spoox-o-m vs gpt-5.3-codex|mux",
+        "pair_type": "same_model",
+        "empirical_var_d_k5": 0.07627170582226762,
+        "analytic_var_d_k5": 0.055404977338136006,
+        "empirical_gain_spread": 0.047282941777323804,
+        "analytic_gain_spread": 0.0029499059888578464
+      },
+      {
+        "pair": "qwen3-coder-480b-a35b|terminus-2 vs grok-4|openhands",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.10263534218590399,
+        "analytic_var_d_k5": 0.034616324724710414,
+        "empirical_gain_spread": 0.0619611848825332,
+        "analytic_gain_spread": 0.003236399054837893
+      },
+      {
+        "pair": "qwen3-coder-480b-a35b|openhands vs minimax-m2.1|terminus-2",
+        "pair_type": "disjoint",
+        "empirical_var_d_k5": 0.08352400408580184,
+        "analytic_var_d_k5": 0.037253667352552075,
+        "empirical_gain_spread": 0.048467824310520935,
+        "analytic_gain_spread": 0.0038582910756104283
+      }
+    ]
+  },
+  "primary_corrected": "matched_fixed_benchmark",
+  "n_pairs": 60,
+  "n_candidate_pairs": 438,
+  "n_rep": 300,
+  "designs": [
+    [
+      10,
+      1
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      10,
+      4
+    ],
+    [
+      10,
+      5
+    ],
+    [
+      20,
+      1
+    ],
+    [
+      20,
+      2
+    ],
+    [
+      20,
+      3
+    ],
+    [
+      20,
+      4
+    ],
+    [
+      20,
+      5
+    ],
+    [
+      30,
+      1
+    ],
+    [
+      30,
+      2
+    ],
+    [
+      30,
+      3
+    ],
+    [
+      30,
+      4
+    ],
+    [
+      30,
+      5
+    ],
+    [
+      45,
+      1
+    ],
+    [
+      45,
+      2
+    ],
+    [
+      45,
+      3
+    ],
+    [
+      45,
+      4
+    ],
+    [
+      45,
+      5
+    ],
+    [
+      60,
+      1
+    ],
+    [
+      60,
+      2
+    ],
+    [
+      60,
+      3
+    ],
+    [
+      60,
+      4
+    ],
+    [
+      60,
+      5
+    ],
+    [
+      75,
+      1
+    ],
+    [
+      75,
+      2
+    ],
+    [
+      75,
+      3
+    ],
+    [
+      75,
+      4
+    ],
+    [
+      75,
+      5
+    ],
+    [
+      89,
+      1
+    ],
+    [
+      89,
+      2
+    ],
+    [
+      89,
+      3
+    ],
+    [
+      89,
+      4
+    ],
+    [
+      89,
+      5
+    ]
+  ],
+  "pair_type_counts": {
+    "disjoint": 46,
+    "same_harness": 8,
+    "same_model": 6
+  },
+  "sigma_xi": 0.38505629735068464,
+  "reproduces_shipped_calibration": {
+    "shipped_mean_signed_error": 0.14236585127734142,
+    "posthoc_mean_signed_error": 0.14236585127734142,
+    "shipped_mae_89x5": 0.37490030265012,
+    "posthoc_mae_89x5": 0.37490030265012
+  },
+  "notes": [
+    "shipped_mismatched: analytic applies (1 - I/N) to the task spread; the bootstrap draws tasks with replacement.",
+    "matched_fixed_benchmark: tasks drawn without replacement (all 89 at I = 89) and the analytic variance keeps only trial noise at I = N (cells and task-by-checkpoint shifts fixed).",
+    "matched_superpopulation: tasks drawn with replacement and no finite-population factor. The bootstrap task spread also contains the 5-trial noise of the observed cells, so a small gap remains by design.",
+    "Residual gaps under a matched model come from the model assumptions (constant logit shift plus sigma_xi, anchor parameters of agent A), not from the resampling scheme. Agent pairs are different models or harnesses, not checkpoints."
+  ]
+}

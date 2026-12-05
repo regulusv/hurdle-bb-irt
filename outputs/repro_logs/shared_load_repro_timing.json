@@ -1,0 +1,43 @@
+{
+  "total_seconds": 2312,
+  "budget_seconds": 1800,
+  "within_budget": false,
+  "stage_marks": [
+    {
+      "t_seconds": 0,
+      "stage": "0. Python environment"
+    },
+    {
+      "t_seconds": 13,
+      "stage": "1. Phase 1 data pipeline"
+    },
+    {
+      "t_seconds": 64,
+      "stage": "2. Phase 2 synthetic gates (background)"
+    },
+    {
+      "t_seconds": 64,
+      "stage": "3. Phase 3 holdouts, bounds, cost design, figures (48 workers)"
+    },
+    {
+      "t_seconds": 1982,
+      "stage": "   waiting for Phase 2"
+    },
+    {
+      "t_seconds": 2230,
+      "stage": "4. pytest"
+    },
+    {
+      "t_seconds": 2306,
+      "stage": "5. Paper build and audit"
+    },
+    {
+      "t_seconds": 2312,
+      "stage": "done in 2312 s"
+    }
+  ],
+  "cpu_count": 64,
+  "load_avg_note": "shared host, load average 65-134 observed during the run (uptime samples at 21:42, 21:52, 22:01)",
+  "phase3_workers": 48,
+  "source": "parsed from the stdout log of the 2026-11-18 21:36 clean-room run (KEEP_REPRO_VENV=1)"
+}

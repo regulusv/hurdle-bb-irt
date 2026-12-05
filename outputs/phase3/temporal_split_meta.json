@@ -1,0 +1,348 @@
+{
+  "strict": {
+    "mode": "strict",
+    "train_frac": 0.7,
+    "n_pairs_dated": 85,
+    "n_pairs_undated_excluded": 10,
+    "n_train_pairs": 59,
+    "n_test_pairs_scored": 0,
+    "n_pairs_excluded_dated": 26,
+    "excluded_pairs": [
+      [
+        "gemini-3-flash-preview",
+        "terminus-2"
+      ],
+      [
+        "gemini-3-pro-preview",
+        "opensage"
+      ],
+      [
+        "glm-4.7",
+        "terminus-2"
+      ],
+      [
+        "claude-opus-4.6",
+        "droid"
+      ],
+      [
+        "gemini-3-pro-preview",
+        "codebrain-1"
+      ],
+      [
+        "gpt-5.3-codex",
+        "terminus-2"
+      ],
+      [
+        "claude-opus-4.6",
+        "terminus-2"
+      ],
+      [
+        "glm-4.7",
+        "claude-code"
+      ],
+      [
+        "claude-opus-4.6",
+        "claude-code"
+      ],
+      [
+        "gpt-5.3-codex",
+        "codebrain-1"
+      ],
+      [
+        "claude-opus-4.6",
+        "mux"
+      ],
+      [
+        "claude-opus-4.6",
+        "judy"
+      ],
+      [
+        "gpt-5.3-codex",
+        "mux"
+      ],
+      [
+        "claude-opus-4.6",
+        "terminus-kira"
+      ],
+      [
+        "gpt-5.3-codex",
+        "droid"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "terminus-kira"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "ante"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "forge"
+      ],
+      [
+        "claude-opus-4.6",
+        "maya"
+      ],
+      [
+        "gpt-5.3-codex",
+        "opensage"
+      ],
+      [
+        "gemini-3-flash-preview",
+        "gemini-cli"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "judy"
+      ],
+      [
+        "claude-opus-4.6",
+        "forge"
+      ],
+      [
+        "gpt-5.3-codex",
+        "spoox-o-m"
+      ],
+      [
+        "gpt-5-nano",
+        "spoox-o-m"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "gemini-cli"
+      ]
+    ],
+    "train_cutoff_started_at": "2026-01-04 05:45:28.041057+00:00",
+    "test_pairs": []
+  },
+  "eligible": {
+    "mode": "eligible",
+    "train_frac": 0.7,
+    "n_pairs_dated": 85,
+    "n_pairs_undated_excluded": 10,
+    "n_train_pairs": 66,
+    "n_test_pairs_scored": 7,
+    "n_pairs_excluded_dated": 12,
+    "excluded_pairs": [
+      [
+        "claude-opus-4.6",
+        "mux"
+      ],
+      [
+        "claude-opus-4.6",
+        "judy"
+      ],
+      [
+        "gpt-5.3-codex",
+        "mux"
+      ],
+      [
+        "claude-opus-4.6",
+        "terminus-kira"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "terminus-kira"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "ante"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "forge"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "judy"
+      ],
+      [
+        "claude-opus-4.6",
+        "forge"
+      ],
+      [
+        "gpt-5.3-codex",
+        "spoox-o-m"
+      ],
+      [
+        "gpt-5-nano",
+        "spoox-o-m"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "gemini-cli"
+      ]
+    ],
+    "train_cutoff_started_at": "2026-02-06 13:08:08.991372+00:00",
+    "test_pairs": [
+      [
+        "glm-4.7",
+        "claude-code"
+      ],
+      [
+        "claude-opus-4.6",
+        "claude-code"
+      ],
+      [
+        "gpt-5.3-codex",
+        "codebrain-1"
+      ],
+      [
+        "gpt-5.3-codex",
+        "droid"
+      ],
+      [
+        "claude-opus-4.6",
+        "maya"
+      ],
+      [
+        "gpt-5.3-codex",
+        "opensage"
+      ],
+      [
+        "gemini-3-flash-preview",
+        "gemini-cli"
+      ]
+    ]
+  },
+  "anchor": {
+    "train_frac": 0.7,
+    "anchor_frac": 0.2,
+    "n_anchor_tasks": 18,
+    "anchor_tasks": [
+      "build-cython-ext",
+      "build-pmars",
+      "build-pov-ray",
+      "code-from-image",
+      "dna-insert",
+      "filter-js-from-html",
+      "fix-git",
+      "fix-ocaml-gc",
+      "largest-eigenval",
+      "llm-inference-batching-scheduler",
+      "merge-diff-arc-agi-task",
+      "multi-source-data-merger",
+      "portfolio-optimization",
+      "pytorch-model-recovery",
+      "qemu-startup",
+      "schemelike-metacircular-eval",
+      "sqlite-db-truncate",
+      "video-processing"
+    ],
+    "n_pairs_dated": 85,
+    "n_pairs_undated_excluded": 10,
+    "n_train_pairs": 59,
+    "n_test_pairs": 26,
+    "n_test_pairs_with_new_model_or_harness": 26,
+    "n_new_models_after_cutoff": 5,
+    "n_new_harnesses_after_cutoff": 7,
+    "train_cutoff_started_at": "2026-01-04 05:45:28.041057+00:00",
+    "test_pairs": [
+      [
+        "gemini-3-flash-preview",
+        "terminus-2"
+      ],
+      [
+        "gemini-3-pro-preview",
+        "opensage"
+      ],
+      [
+        "glm-4.7",
+        "terminus-2"
+      ],
+      [
+        "claude-opus-4.6",
+        "droid"
+      ],
+      [
+        "gemini-3-pro-preview",
+        "codebrain-1"
+      ],
+      [
+        "gpt-5.3-codex",
+        "terminus-2"
+      ],
+      [
+        "claude-opus-4.6",
+        "terminus-2"
+      ],
+      [
+        "glm-4.7",
+        "claude-code"
+      ],
+      [
+        "claude-opus-4.6",
+        "claude-code"
+      ],
+      [
+        "gpt-5.3-codex",
+        "codebrain-1"
+      ],
+      [
+        "claude-opus-4.6",
+        "mux"
+      ],
+      [
+        "claude-opus-4.6",
+        "judy"
+      ],
+      [
+        "gpt-5.3-codex",
+        "mux"
+      ],
+      [
+        "claude-opus-4.6",
+        "terminus-kira"
+      ],
+      [
+        "gpt-5.3-codex",
+        "droid"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "terminus-kira"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "ante"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "forge"
+      ],
+      [
+        "claude-opus-4.6",
+        "maya"
+      ],
+      [
+        "gpt-5.3-codex",
+        "opensage"
+      ],
+      [
+        "gemini-3-flash-preview",
+        "gemini-cli"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "judy"
+      ],
+      [
+        "claude-opus-4.6",
+        "forge"
+      ],
+      [
+        "gpt-5.3-codex",
+        "spoox-o-m"
+      ],
+      [
+        "gpt-5-nano",
+        "spoox-o-m"
+      ],
+      [
+        "gemini-3.1-pro-preview",
+        "gemini-cli"
+      ]
+    ]
+  }
+}

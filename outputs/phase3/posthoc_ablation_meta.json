@@ -1,0 +1,204 @@
+{
+  "label": "POST HOC / EXPLORATORY ablation (not pre-registered)",
+  "disclosure": {
+    "benign_exception_rule": "A trial with an exception and reward == 1 keeps Z = 1, Y = 1 (benign exception). Z = 0 iff exception AND reward != 1.",
+    "exogenous_only_rule": "Variant e: Z = 0 iff the trial had an exogenous exception (exc_is_exogenous) AND reward != 1; every other abort counts as a failed attempt (Z = 1, W = 0).",
+    "n_primary_trials": 67548,
+    "n_benign_exceptions_primary": 1484,
+    "benign_by_source_and_type": {
+      "harbor|AgentTimeoutError": 686,
+      "harbor|NonZeroAgentExitCodeError": 148,
+      "yoonholee|AgentTimeoutError": 650
+    },
+    "benign_by_source": {
+      "harbor": 834,
+      "yoonholee": 650
+    },
+    "n_2core_cells": 8455,
+    "n_2core_aborts": 6977,
+    "n_2core_exogenous_aborts_cells": 189,
+    "n_canonical_trials": 42353,
+    "n_canonical_exogenous_aborts": 189,
+    "exo_cell_counts_match_trials": true
+  },
+  "temporal_label": "temporal_18task_calibration",
+  "temporal_note": "Temporal anchor split = 18-task calibration of each newer pair (the anchors fit u_mh and nu_mh); it is not a cold start. 20 anchor-task draws, seeds 20261118..20261137; draw 0 = the shipped split.",
+  "temporal_draws": [
+    {
+      "draw": 0,
+      "seed": 20261118,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 1,
+      "seed": 20261119,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 2,
+      "seed": 20261120,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 3,
+      "seed": 20261121,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 4,
+      "seed": 20261122,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 5,
+      "seed": 20261123,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 6,
+      "seed": 20261124,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 7,
+      "seed": 20261125,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 8,
+      "seed": 20261126,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 9,
+      "seed": 20261127,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 10,
+      "seed": 20261128,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 11,
+      "seed": 20261129,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 12,
+      "seed": 20261130,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 13,
+      "seed": 20261131,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 14,
+      "seed": 20261132,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 15,
+      "seed": 20261133,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 16,
+      "seed": 20261134,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 17,
+      "seed": 20261135,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 18,
+      "seed": 20261136,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    },
+    {
+      "draw": 19,
+      "seed": 20261137,
+      "n_test_pairs": 26,
+      "n_train_pairs": 59,
+      "n_anchor_tasks": 18
+    }
+  ],
+  "fit_seconds_median": {
+    "GLMM": 63.81402254104614,
+    "a_hurdle": 24.51357889175415,
+    "b_hurdle_bbstage1": 29.078198432922363,
+    "c_bbirt_nohurdle": 26.60741877555847,
+    "d1_bbirt_global_rho": 19.044804096221924,
+    "d2_bbirt_no_kappa": 24.63861107826233,
+    "d3_bbirt_kappa_only": 20.740248203277588,
+    "e_hurdle_exogenous": 31.705222129821777
+  },
+  "n_predictions": 726000,
+  "rho_s_bbstage1": {
+    "mean": 0.31569311330668004,
+    "min": 0.2774445650201382,
+    "max": 0.3241607985733328,
+    "n_folds": 230
+  },
+  "sigma_rho_terms_c_bbirt_nohurdle": {
+    "sigma_kappa": 0.2887078947683577,
+    "sigma_zeta": 0.6529659986535388,
+    "sigma_delta": 0.6331548968959231
+  },
+  "sigma_rho_terms_a_hurdle": {
+    "sigma_kappa": 0.3101211645719045,
+    "sigma_zeta": 0.6460004333717051,
+    "sigma_delta": 0.7264741964381897
+  },
+  "reproduces_shipped_a_hurdle": {
+    "n_cells_compared": 20602,
+    "n_folds_compared": 192,
+    "max_abs_diff_pass_pow_k_raw": 0.0,
+    "max_abs_diff_pass_at_k_raw": 0.0,
+    "max_abs_diff_wedge_raw": 0.0,
+    "max_abs_diff_p1_raw": 0.0,
+    "bit_identical": true
+  }
+}

@@ -1,0 +1,14 @@
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.1.1
+pyarrow==26.0.1
+matplotlib==3.11.2
+torch==2.15.0
+pytest==9.2.0
+networkx==3.7
+PyYAML==6.0.3
+huggingface_hub==2.4.0
+requests==2.34.2
+jax==0.12.0.1
+jaxlib==0.12.0.1
+numpyro==0.22.0

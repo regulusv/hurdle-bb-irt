@@ -1,0 +1,244 @@
+{
+  "criterion": "Hurdle-BB-IRT RMSE < baseline on Pass^5 and wedge, p < 0.05 (one-sided paired two-way task x pair cluster bootstrap, 10000x), on every LOPO row (K0 = 0 and 2, full cost table)",
+  "lopo_k0=0|full|pass_pow_k|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.31656871242343315,
+    "baseline_rmse": 0.3260282995832847,
+    "p": 0.0165983401659834,
+    "pass": true
+  },
+  "lopo_k0=0|full|pass_pow_k|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.31656871242343315,
+    "baseline_rmse": 0.33825848190453217,
+    "p": 9.999000099990002e-05,
+    "pass": true
+  },
+  "lopo_k0=0|full|wedge|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.41858491120575875,
+    "baseline_rmse": 0.4505015967812147,
+    "p": 9.999000099990002e-05,
+    "pass": true
+  },
+  "lopo_k0=0|full|wedge|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.41858491120575875,
+    "baseline_rmse": 0.4799103640639174,
+    "p": 9.999000099990002e-05,
+    "pass": true
+  },
+  "lopo_k0=0|cost_logged|pass_pow_k|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.28472983581997935,
+    "baseline_rmse": 0.2967445647259796,
+    "p": 0.004399560043995601,
+    "pass": true
+  },
+  "lopo_k0=0|cost_logged|pass_pow_k|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.28472983581997935,
+    "baseline_rmse": 0.30581788488725176,
+    "p": 0.00019998000199980003,
+    "pass": true
+  },
+  "lopo_k0=0|cost_logged|wedge|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.40769211449339665,
+    "baseline_rmse": 0.43875974893979713,
+    "p": 9.999000099990002e-05,
+    "pass": true
+  },
+  "lopo_k0=0|cost_logged|wedge|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.40769211449339665,
+    "baseline_rmse": 0.4740177414262861,
+    "p": 9.999000099990002e-05,
+    "pass": true
+  },
+  "lopo_k0=2|full|pass_pow_k|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.23136431646011033,
+    "baseline_rmse": 0.24779422834084583,
+    "p": 0.009599040095990401,
+    "pass": true
+  },
+  "lopo_k0=2|full|pass_pow_k|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.23136431646011033,
+    "baseline_rmse": 0.23968857744739305,
+    "p": 0.043795620437956206,
+    "pass": true
+  },
+  "lopo_k0=2|full|wedge|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.3316313314234257,
+    "baseline_rmse": 0.37711674864960265,
+    "p": 9.999000099990002e-05,
+    "pass": true
+  },
+  "lopo_k0=2|full|wedge|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.3316313314234257,
+    "baseline_rmse": 0.35662869251746476,
+    "p": 9.999000099990002e-05,
+    "pass": true
+  },
+  "lopo_k0=2|cost_logged|pass_pow_k|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.21010528786829183,
+    "baseline_rmse": 0.23034033241948346,
+    "p": 0.0045995400459954,
+    "pass": true
+  },
+  "lopo_k0=2|cost_logged|pass_pow_k|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.21010528786829183,
+    "baseline_rmse": 0.21945598310657266,
+    "p": 0.0598940105989401,
+    "pass": false
+  },
+  "lopo_k0=2|cost_logged|wedge|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.3213992416026309,
+    "baseline_rmse": 0.3606558469875789,
+    "p": 9.999000099990002e-05,
+    "pass": true
+  },
+  "lopo_k0=2|cost_logged|wedge|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.3213992416026309,
+    "baseline_rmse": 0.34788651572238993,
+    "p": 9.999000099990002e-05,
+    "pass": true
+  },
+  "temporal_anchor_k0=0|full|pass_pow_k|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.3786807717885403,
+    "baseline_rmse": 0.41227856914649064,
+    "p": 9.999000099990002e-05,
+    "pass": true
+  },
+  "temporal_anchor_k0=0|full|pass_pow_k|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.3786807717885403,
+    "baseline_rmse": 0.4335356578248524,
+    "p": 9.999000099990002e-05,
+    "pass": true
+  },
+  "temporal_anchor_k0=0|full|wedge|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.440538405460579,
+    "baseline_rmse": 0.5014574510182763,
+    "p": 9.999000099990002e-05,
+    "pass": true
+  },
+  "temporal_anchor_k0=0|full|wedge|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.440538405460579,
+    "baseline_rmse": 0.4940808546013481,
+    "p": 9.999000099990002e-05,
+    "pass": true
+  },
+  "temporal_anchor_k0=0|cost_logged|pass_pow_k|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.36964049879352423,
+    "baseline_rmse": 0.39153321964954513,
+    "p": 0.08199180081991801,
+    "pass": false
+  },
+  "temporal_anchor_k0=0|cost_logged|pass_pow_k|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.36964049879352423,
+    "baseline_rmse": 0.40487991409131985,
+    "p": 0.022397760223977603,
+    "pass": true
+  },
+  "temporal_anchor_k0=0|cost_logged|wedge|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.4477986844507792,
+    "baseline_rmse": 0.4923371803693835,
+    "p": 0.004199580041995801,
+    "pass": true
+  },
+  "temporal_anchor_k0=0|cost_logged|wedge|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.4477986844507792,
+    "baseline_rmse": 0.49376445198516083,
+    "p": 0.004399560043995601,
+    "pass": true
+  },
+  "temporal_anchor_k0=2|full|pass_pow_k|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.27615914725231816,
+    "baseline_rmse": 0.27568666560370786,
+    "p": 0.5004499550044995,
+    "pass": false
+  },
+  "temporal_anchor_k0=2|full|pass_pow_k|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.27615914725231816,
+    "baseline_rmse": 0.27932490058763315,
+    "p": 0.36236376362363765,
+    "pass": false
+  },
+  "temporal_anchor_k0=2|full|wedge|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.36049940302045397,
+    "baseline_rmse": 0.40374787362807213,
+    "p": 0.0029997000299970002,
+    "pass": true
+  },
+  "temporal_anchor_k0=2|full|wedge|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.36049940302045397,
+    "baseline_rmse": 0.3659429623147332,
+    "p": 0.28987101289871015,
+    "pass": false
+  },
+  "temporal_anchor_k0=2|cost_logged|pass_pow_k|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.28413180402542615,
+    "baseline_rmse": 0.27217337433178107,
+    "p": 0.7511248875112488,
+    "pass": false
+  },
+  "temporal_anchor_k0=2|cost_logged|pass_pow_k|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.28413180402542615,
+    "baseline_rmse": 0.2769170208479212,
+    "p": 0.6499350064993501,
+    "pass": false
+  },
+  "temporal_anchor_k0=2|cost_logged|wedge|vs_BinarizedBackboneScaffoldIRT": {
+    "hurdle_rmse": 0.372789592110354,
+    "baseline_rmse": 0.3980396723378238,
+    "p": 0.0917908209179082,
+    "pass": false
+  },
+  "temporal_anchor_k0=2|cost_logged|wedge|vs_ClampedBetaIRT": {
+    "hurdle_rmse": 0.372789592110354,
+    "baseline_rmse": 0.3652396644699499,
+    "p": 0.6361363863613638,
+    "pass": false
+  },
+  "n_primary_rows": 8,
+  "n_primary_rows_pass": 8,
+  "pass_primary_lopo_full": true,
+  "pass_at_1_vs_glmm": {
+    "lopo_k0=0": {
+      "hurdle_rmse": 0.2423631171338386,
+      "glmm_rmse": 0.24883464335624314,
+      "diff": -0.0064715262224045444,
+      "ci95": [
+        -0.01129218024481679,
+        -0.002010326943211332
+      ],
+      "two_sided_p": 0.0035996400359964,
+      "tie": false
+    },
+    "lopo_k0=2": {
+      "hurdle_rmse": 0.2257030101777198,
+      "glmm_rmse": 0.22370720231981073,
+      "diff": 0.0019958078579090655,
+      "ci95": [
+        -0.0044420844938670104,
+        0.008512205548595534
+      ],
+      "two_sided_p": 0.5363463653634637,
+      "tie": true
+    },
+    "temporal_anchor_k0=0": {
+      "hurdle_rmse": 0.269442639799026,
+      "glmm_rmse": 0.2911724235713644,
+      "diff": -0.021729783772338418,
+      "ci95": [
+        -0.034547728673175654,
+        -0.009168629151799128
+      ],
+      "two_sided_p": 0.00039996000399960006,
+      "tie": false
+    },
+    "temporal_anchor_k0=2": {
+      "hurdle_rmse": 0.23698069470154454,
+      "glmm_rmse": 0.22506663893581083,
+      "diff": 0.011914055765733705,
+      "ci95": [
+        -0.0012930808646036422,
+        0.02648656361007136
+      ],
+      "two_sided_p": 0.07859214078592136,
+      "tie": true
+    }
+  }
+}

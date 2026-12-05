@@ -1,0 +1,66 @@
+{
+  "total_seconds": 1847,
+  "budget_seconds": 1800,
+  "within_budget": false,
+  "stage_marks": [
+    {
+      "t_seconds": 0,
+      "stage": "0. Python environment"
+    },
+    {
+      "t_seconds": 4,
+      "stage": "1. Phase 1 data pipeline"
+    },
+    {
+      "t_seconds": 52,
+      "stage": "2. Phase 2 synthetic gates (background)"
+    },
+    {
+      "t_seconds": 52,
+      "stage": "3. Phase 3 holdouts, bounds, cost design, figures (24 workers)"
+    },
+    {
+      "t_seconds": 1761,
+      "stage": "   waiting for Phase 2"
+    },
+    {
+      "t_seconds": 1762,
+      "stage": "4. pytest"
+    },
+    {
+      "t_seconds": 1843,
+      "stage": "5. Paper build and audit"
+    },
+    {
+      "t_seconds": 1847,
+      "stage": "done in 1847 s"
+    }
+  ],
+  "cpu_count": 64,
+  "load_avg_start": "57.54 56.27 63.96",
+  "load_avg_end": "23.63 40.69 53.56",
+  "phase3_workers": 24,
+  "start_epoch": 1795044036,
+  "end_epoch": 1795045883,
+  "finished_at": "2026-11-18T23:51:23+0000",
+  "identity": {
+    "n_files": 10,
+    "n_identical": 10,
+    "phase1_phase3_files": {
+      "outputs/phase1/phase1_audit_summary.json": true,
+      "outputs/phase3/cost_allocator_ab.json": true,
+      "outputs/phase3/full_fit_params.json": true,
+      "outputs/phase3/gate3a_holdout.json": true,
+      "outputs/phase3/holdout_rmse_tables.json": true,
+      "outputs/phase3/phase3_gates.json": true,
+      "outputs/phase3/rank_fidelity_tau.json": true,
+      "outputs/phase3/rlvr_wedge_selection.json": true,
+      "outputs/phase3/stratified_bounds.json": true,
+      "outputs/phase3/temporal_split_meta.json": true
+    },
+    "phase2_files": {
+      "outputs/phase2/phase2_synthetic_summary.json": false
+    },
+    "note": "Phase 2 NUTS numbers vary with XLA CPU thread scheduling; MAP, Laplace and recovery numbers are deterministic."
+  }
+}

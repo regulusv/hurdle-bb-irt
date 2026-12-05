@@ -1,0 +1,2248 @@
+{
+ "generated_by": "src/data/graph_audit.py",
+ "panel": {
+  "n_trials": 68438,
+  "n_trials_primary": 67548,
+  "n_trials_harbor": 32299,
+  "n_trials_yoonholee_only": 36139,
+  "n_submissions_harbor": 74,
+  "n_pairs_yoonholee_only": 81,
+  "excluded_non_tb20_submissions": [
+   "0error-Ledger__Claude-Opus-4.7 (terminal-bench-2-1)"
+  ],
+  "n_models": 53,
+  "n_harnesses": 56,
+  "n_tasks": 89,
+  "n_cells": 13617,
+  "n_cells_2core": 8455,
+  "z_source_counts": {
+   "yoonholee_inferred": 36139,
+   "harbor_exception_stats": 32299
+  },
+  "cost_source_counts": {
+   "task_tokens_x_price": 32201,
+   "logged": 29269,
+   "global_median": 6282,
+   "token_price": 686
+  },
+  "frac_cost_logged": 0.4276717613022005,
+  "started_at_source_counts": {
+   "job_result": 23492,
+   "yoonholee_trial": 22200,
+   "pair_median": 16960,
+   "missing": 4896,
+   "trial_result": 890
+  },
+  "n_pairs_primary_with_started_at": 142,
+  "n_pairs_primary": 153
+ },
+ "gate_1a_accounting": {
+  "n_job_evals_checked": 244,
+  "n_with_official_mean": 239,
+  "max_abs_mean_error": 0.0,
+  "all_means_within_1e-4": true,
+  "n_with_official_n_trials": 243,
+  "all_counts_match_n_trials": true,
+  "count_identity_reward1_plus_reward0_eq_n": true,
+  "n_retried_away_attempts_dropped": 36,
+  "z0_implies_y0_violations": 0,
+  "w_solve_consistency_violations": 0,
+  "jobs_without_official_mean": [
+   "Dirac__Gemini-3-Flash-Preview/2026-04-18__15-04-03",
+   "WozCode__Claude-Opus-4.6/2026-03-28__16-52-39",
+   "logos-latest__claude-opus-4.7/2026-04-21",
+   "logos-ts__claude-opus-4.7/2026-04-19",
+   "logos__claude-opus-4.6/2026-04-09"
+  ],
+  "pass": true
+ },
+ "gate_1b_graph": {
+  "n_primary_pairs": 153,
+  "n_single_model_primary_pairs": 146,
+  "n_eligible_edges_kmed_ge5": 142,
+  "graph_nodes_models": 47,
+  "graph_nodes_harnesses": 50,
+  "two_core_n_components": 1,
+  "two_core_component_sizes": [
+   43
+  ],
+  "two_core_n_models": 25,
+  "two_core_n_harnesses": 18,
+  "two_core_n_edges": 95,
+  "two_core_n_bridges": 0,
+  "two_core_n_non_bridge_edges": 95,
+  "two_core_models": [
+   "claude-haiku-4.5",
+   "claude-opus-4.1",
+   "claude-opus-4.5",
+   "claude-opus-4.6",
+   "claude-sonnet-4.5",
+   "gemini-2.5-flash",
+   "gemini-2.5-pro",
+   "gemini-3-flash-preview",
+   "gemini-3-pro-preview",
+   "gemini-3.1-pro-preview",
+   "glm-4.7",
+   "gpt-5",
+   "gpt-5-codex",
+   "gpt-5-mini",
+   "gpt-5-nano",
+   "gpt-5.1-codex",
+   "gpt-5.2",
+   "gpt-5.3-codex",
+   "gpt-oss-120b",
+   "gpt-oss-20b",
+   "grok-4",
+   "grok-code-fast-1",
+   "kimi-k2-instruct-0905",
+   "minimax-m2.1",
+   "qwen3-coder-480b-a35b"
+  ],
+  "two_core_harnesses": [
+   "ante",
+   "claude-code",
+   "codebrain-1",
+   "codex",
+   "droid",
+   "forge",
+   "gemini-cli",
+   "goose",
+   "judy",
+   "letta-code",
+   "maya",
+   "mini-swe-agent",
+   "mux",
+   "openhands",
+   "opensage",
+   "spoox-o-m",
+   "terminus-2",
+   "terminus-kira"
+  ],
+  "two_core_edges_from_harbor": 26,
+  "two_core_edges_from_yoonholee": 69,
+  "harbor_only_two_core": {
+   "n_models": 4,
+   "n_harnesses": 9,
+   "n_edges": 18,
+   "n_non_bridge_edges": 18
+  },
+  "thresholds": {
+   "models": 12,
+   "harnesses": 12,
+   "non_bridge_edges": 25,
+   "min_k": 5
+  },
+  "pass": true,
+  "fallback_triggered": false
+ },
+ "gate_1c_signal": {
+  "p_abort_all_primary": 0.15768046426245041,
+  "p_abort_harbor_exact_labels": 0.1340598780147992,
+  "p_abort_2core": 0.16473449342431468,
+  "rank_flips": {
+   "n_agents_ranked": 95,
+   "n_agent_pairs": 4465,
+   "n_agent_pairs_tested": 4465,
+   "n_flips_point_estimate": 220,
+   "n_flips_p_lt_0_05": 3,
+   "n_flips_p_lt_0_01": 1,
+   "n_flips_iut_q_lt_0_05_bh_full_family": 0,
+   "n_reversals_sem_p_lt_0_05": 36,
+   "n_reversals_sem_p_lt_0_01": 14,
+   "n_reversals_sem_q_lt_0_05_bh": 2,
+   "n_flips_same_harness_point": 32,
+   "n_flips_same_harness_p_lt_0_05": 1,
+   "n_reversals_same_harness_sem_p_lt_0_01": 5,
+   "min_p_flip": 0.006,
+   "kendall_tau_raw_vs_sem": 0.8996640537513997,
+   "bootstrap": {
+    "n_boot": 1000,
+    "unit": "task (cluster) resampling with replacement, paired raw/sem",
+    "seed": 20261118,
+    "p_flip": "fraction of replicates where the raw order OR the reversed semantic order fails (strict, both orders must hold)",
+    "p_sem_order": "fraction of replicates where the semantic gap does not have the sign opposite to the published raw point-estimate order",
+    "support": "common tasks of the two agents with K_total>=5 and K_clean>=1"
+   }
+  },
+  "rho_shift": {
+   "mean_rho_raw": 0.5819477911271912,
+   "mean_rho_sem": 0.6078887189912808,
+   "mean_delta_rho_sem_minus_raw": 0.025940927864089646,
+   "abs_delta": 0.025940927864089646,
+   "bootstrap_ci95": [
+    -0.001493071780832932,
+    0.04921896520024815
+   ],
+   "p_value_two_sided": 0.064,
+   "n_pairs": 95,
+   "n_boot": 1000
+  },
+  "pass_abort": true,
+  "flip_criterion": "n agent pairs with p_flip_bootstrap < 0.01 (intersection-union test) >= 3",
+  "n_flips_gate": 1,
+  "pass_rho": false,
+  "pass_flips": false,
+  "original_preregistered_pass": false,
+  "verified_signals": {
+   "pass5_gap": {
+    "estimator": "Jeffreys E[p^5] on both sides; cells with K_total>=5 and K_clean>=1",
+    "mean_pass5_raw": 0.2437116757376254,
+    "mean_pass5_sem": 0.28231983586114634,
+    "mean_gap_sem_minus_raw": 0.03860816012352091,
+    "relative_gap": 0.158417359392685,
+    "bootstrap_ci95": [
+     0.029957775304874628,
+     0.04739282534649894
+    ],
+    "p_value_one_sided": 0.000999000999000999,
+    "agent_gap_min_max": [
+     2.1945224719100744e-05,
+     0.12264363686399218
+    ],
+    "kendall_tau_raw_vs_sem": 0.8996640537513997,
+    "kendall_tau_ci95": [
+     0.8696416573348265,
+     0.9126539753639417
+    ],
+    "note": "sem >= raw holds cell by cell by construction (aborted trials have Y=0), so the direction is mechanical; the informative quantities are the size of the gap and its spread across agents (which changes ranks).",
+    "exact_kclean_ge5_subset": {
+     "n_cells": 5696,
+     "frac_of_2core_cells": 0.6736842105263158,
+     "mean_cell_gap": 0.0,
+     "n_cells_with_aborts": 6
+    }
+   },
+   "abort_clustering_within_agent": {
+    "statistic": "mean over agents (with >=1 abort) of the ANOVA ICC of abort counts across tasks",
+    "n_agents": 95,
+    "mean_icc_abort": 0.45514072961353974,
+    "null": "parametric: aborts iid Binomial(K, agent abort rate) per cell",
+    "null_mean": 0.0001893293590229147,
+    "null_q99": 0.007975426550642819,
+    "p_value": 0.000999000999000999
+   },
+   "abort_concordance_across_agents": {
+    "statistic": "mean pairwise Spearman correlation of per-task abort rates across agents",
+    "n_agents": 95,
+    "mean_spearman": 0.29930495532611784,
+    "null": "task labels permuted independently within each agent",
+    "null_mean": -3.586108368959784e-05,
+    "null_q99": 0.0038206797164106474,
+    "p_value": 0.000999000999000999
+   },
+   "rho_raw_above_iid_theory": {
+    "n_agents": 95,
+    "frac_rho_raw_above_theory": 0.9789473684210527,
+    "mean_rho_raw_minus_theory": 0.15692505865814566,
+    "bootstrap_ci95": [
+     0.11626754780634184,
+     0.19841516626784222
+    ],
+    "p_value_one_sided": 0.000999000999000999,
+    "corr_theory_empirical": 0.6638130124274934
+   }
+  },
+  "revised_criterion": "P(Z=0) >= 10% on all primary trials AND on Harbor exact labels; raw-vs-clean Pass^5 gap p < 0.001 (paired task bootstrap); within-agent task clustering of aborts p < 0.001 (parametric iid null)",
+  "pass_abort_10pct": true,
+  "pass_pass5_gap": true,
+  "pass_abort_clustering": true,
+  "pass": true
+ },
+ "sensitivity": {
+  "unbiased_kclean_ge5_subset": {
+   "n_agents_ranked": 95,
+   "n_agent_pairs": 4465,
+   "n_agent_pairs_tested": 4333,
+   "n_flips_point_estimate": 0,
+   "n_flips_p_lt_0_05": 0,
+   "n_flips_p_lt_0_01": 0,
+   "n_flips_iut_q_lt_0_05_bh_full_family": 0,
+   "n_reversals_sem_p_lt_0_05": 0,
+   "n_reversals_sem_p_lt_0_01": 0,
+   "n_reversals_sem_q_lt_0_05_bh": 0,
+   "n_flips_same_harness_point": 0,
+   "n_flips_same_harness_p_lt_0_05": 0,
+   "n_reversals_same_harness_sem_p_lt_0_01": 0,
+   "min_p_flip": null,
+   "kendall_tau_raw_vs_sem": 0.9999999999999998,
+   "bootstrap": {
+    "n_boot": 1000,
+    "unit": "task (cluster) resampling with replacement, paired raw/sem",
+    "seed": 20261118,
+    "p_flip": "fraction of replicates where the raw order OR the reversed semantic order fails (strict, both orders must hold)",
+    "p_sem_order": "fraction of replicates where the semantic gap does not have the sign opposite to the published raw point-estimate order",
+    "support": "common tasks of the two agents with K_total>=5 and K_clean>=1"
+   }
+  },
+  "harbor_exact_only": {
+   "n_agents_ranked": 26,
+   "n_agent_pairs": 325,
+   "n_agent_pairs_tested": 325,
+   "n_flips_point_estimate": 23,
+   "n_flips_p_lt_0_05": 0,
+   "n_flips_p_lt_0_01": 0,
+   "n_flips_iut_q_lt_0_05_bh_full_family": 0,
+   "n_reversals_sem_p_lt_0_05": 3,
+   "n_reversals_sem_p_lt_0_01": 0,
+   "n_reversals_sem_q_lt_0_05_bh": 0,
+   "n_flips_same_harness_point": 0,
+   "n_flips_same_harness_p_lt_0_05": 0,
+   "n_reversals_same_harness_sem_p_lt_0_01": 0,
+   "min_p_flip": 0.261,
+   "kendall_tau_raw_vs_sem": 0.8584615384615385,
+   "bootstrap": {
+    "n_boot": 1000,
+    "unit": "task (cluster) resampling with replacement, paired raw/sem",
+    "seed": 20261118,
+    "p_flip": "fraction of replicates where the raw order OR the reversed semantic order fails (strict, both orders must hold)",
+    "p_sem_order": "fraction of replicates where the semantic gap does not have the sign opposite to the published raw point-estimate order",
+    "support": "common tasks of the two agents with K_total>=5 and K_clean>=1"
+   }
+  },
+  "exogenous_only_hurdle": {
+   "n_agents_ranked": 95,
+   "n_agent_pairs": 4465,
+   "n_agent_pairs_tested": 4465,
+   "n_flips_point_estimate": 11,
+   "n_flips_p_lt_0_05": 0,
+   "n_flips_p_lt_0_01": 0,
+   "n_flips_iut_q_lt_0_05_bh_full_family": 0,
+   "n_reversals_sem_p_lt_0_05": 0,
+   "n_reversals_sem_p_lt_0_01": 0,
+   "n_reversals_sem_q_lt_0_05_bh": 0,
+   "n_flips_same_harness_point": 0,
+   "n_flips_same_harness_p_lt_0_05": 0,
+   "n_reversals_same_harness_sem_p_lt_0_01": 0,
+   "min_p_flip": 0.785,
+   "kendall_tau_raw_vs_sem": 0.9950727883538631,
+   "bootstrap": {
+    "n_boot": 1000,
+    "unit": "task (cluster) resampling with replacement, paired raw/sem",
+    "seed": 20261118,
+    "p_flip": "fraction of replicates where the raw order OR the reversed semantic order fails (strict, both orders must hold)",
+    "p_sem_order": "fraction of replicates where the semantic gap does not have the sign opposite to the published raw point-estimate order",
+    "support": "common tasks of the two agents with K_total>=5 and K_clean>=1"
+   }
+  },
+  "mixed_unbiased_plugin_estimator": {
+   "n_agents_ranked": 95,
+   "n_agent_pairs": 4465,
+   "n_agent_pairs_tested": 4465,
+   "n_flips_point_estimate": 297,
+   "n_flips_p_lt_0_05": 2,
+   "n_flips_p_lt_0_01": 0,
+   "n_flips_iut_q_lt_0_05_bh_full_family": 0,
+   "n_reversals_sem_p_lt_0_05": 58,
+   "n_reversals_sem_p_lt_0_01": 22,
+   "n_reversals_sem_q_lt_0_05_bh": 6,
+   "n_flips_same_harness_point": 45,
+   "n_flips_same_harness_p_lt_0_05": 0,
+   "n_reversals_same_harness_sem_p_lt_0_01": 7,
+   "min_p_flip": 0.026,
+   "kendall_tau_raw_vs_sem": 0.8436178230526398,
+   "bootstrap": {
+    "n_boot": 1000,
+    "unit": "task (cluster) resampling with replacement, paired raw/sem",
+    "seed": 20261118,
+    "p_flip": "fraction of replicates where the raw order OR the reversed semantic order fails (strict, both orders must hold)",
+    "p_sem_order": "fraction of replicates where the semantic gap does not have the sign opposite to the published raw point-estimate order",
+    "support": "common tasks of the two agents with K_total>=5 and K_clean>=1"
+   }
+  },
+  "exogenous_only_p_abort_primary": 0.005225913424527743
+ },
+ "aborts": {
+  "all_primary": {
+   "n_trials": 67548,
+   "p_abort": 0.15768046426245041,
+   "p_abort_exogenous": 0.005225913424527743,
+   "by_exc_type": {
+    "AgentTimeoutError": 9795,
+    "RuntimeError": 284,
+    "MissingTrialInferred": 157,
+    "AgentSetupTimeoutError": 116,
+    "VerifierTimeoutError": 92,
+    "NonZeroAgentExitCodeError": 88,
+    "EnvironmentStartTimeoutError": 34,
+    "DaytonaError": 33,
+    "RewardFileNotFoundError": 10,
+    "BadRequestError": 9,
+    "NameError": 8,
+    "OSError": 8,
+    "AttributeError": 4,
+    "DownloadVerifierDirError": 4,
+    "AddTestsDirError": 4,
+    "KeyError": 1,
+    "CommandExitException": 1,
+    "TimeoutException": 1,
+    "InfraBootstrapFailure": 1,
+    "NotFoundError": 1
+   },
+   "rate_by_exc_type": {
+    "AgentTimeoutError": 0.14500799431515368,
+    "RuntimeError": 0.004204417599336768,
+    "MissingTrialInferred": 0.002324273109492509,
+    "AgentSetupTimeoutError": 0.0017172973293065673,
+    "VerifierTimeoutError": 0.001361994433587967,
+    "NonZeroAgentExitCodeError": 0.0013027772843015337,
+    "EnvironmentStartTimeoutError": 0.0005033457689346835,
+    "DaytonaError": 0.0004885414816130752,
+    "RewardFileNotFoundError": 0.00014804287321608337,
+    "BadRequestError": 0.00013323858589447504,
+    "NameError": 0.0001184342985728667,
+    "OSError": 0.0001184342985728667,
+    "AttributeError": 5.921714928643335e-05,
+    "DownloadVerifierDirError": 5.921714928643335e-05,
+    "AddTestsDirError": 5.921714928643335e-05,
+    "KeyError": 1.4804287321608338e-05,
+    "CommandExitException": 1.4804287321608338e-05,
+    "TimeoutException": 1.4804287321608338e-05,
+    "InfraBootstrapFailure": 1.4804287321608338e-05,
+    "NotFoundError": 1.4804287321608338e-05
+   },
+   "by_category": {
+    "agent_timeout": 9795,
+    "other": 313,
+    "missing_inferred": 157,
+    "agent_setup": 116,
+    "verifier": 102,
+    "agent_exit": 88,
+    "sandbox_infra": 71,
+    "api": 9
+   },
+   "n_benign_exceptions_reward1": 1484
+  },
+  "harbor_exact": {
+   "n_trials": 32299,
+   "p_abort": 0.1340598780147992,
+   "p_abort_exogenous": 0.006068299328152575,
+   "by_exc_type": {
+    "AgentTimeoutError": 3631,
+    "RuntimeError": 284,
+    "AgentSetupTimeoutError": 116,
+    "VerifierTimeoutError": 92,
+    "NonZeroAgentExitCodeError": 88,
+    "EnvironmentStartTimeoutError": 34,
+    "DaytonaError": 33,
+    "RewardFileNotFoundError": 10,
+    "BadRequestError": 9,
+    "NameError": 8,
+    "OSError": 8,
+    "AttributeError": 4,
+    "DownloadVerifierDirError": 4,
+    "AddTestsDirError": 4,
+    "KeyError": 1,
+    "CommandExitException": 1,
+    "TimeoutException": 1,
+    "InfraBootstrapFailure": 1,
+    "NotFoundError": 1
+   },
+   "rate_by_exc_type": {
+    "AgentTimeoutError": 0.11241834112511223,
+    "RuntimeError": 0.00879284188364965,
+    "AgentSetupTimeoutError": 0.0035914424595188707,
+    "VerifierTimeoutError": 0.0028483853989287595,
+    "NonZeroAgentExitCodeError": 0.002724542555497074,
+    "EnvironmentStartTimeoutError": 0.0010526641691693242,
+    "DaytonaError": 0.0010217034583114028,
+    "RewardFileNotFoundError": 0.000309607108579213,
+    "BadRequestError": 0.0002786463977212917,
+    "NameError": 0.00024768568686337036,
+    "OSError": 0.00024768568686337036,
+    "AttributeError": 0.00012384284343168518,
+    "DownloadVerifierDirError": 0.00012384284343168518,
+    "AddTestsDirError": 0.00012384284343168518,
+    "KeyError": 3.0960710857921295e-05,
+    "CommandExitException": 3.0960710857921295e-05,
+    "TimeoutException": 3.0960710857921295e-05,
+    "InfraBootstrapFailure": 3.0960710857921295e-05,
+    "NotFoundError": 3.0960710857921295e-05
+   },
+   "by_category": {
+    "agent_timeout": 3631,
+    "other": 313,
+    "agent_setup": 116,
+    "verifier": 102,
+    "agent_exit": 88,
+    "sandbox_infra": 71,
+    "api": 9
+   },
+   "n_benign_exceptions_reward1": 834
+  },
+  "two_core": {
+   "n_trials": 42353,
+   "p_abort": 0.16473449342431468,
+   "p_abort_exogenous": 0.004462493802091941,
+   "by_exc_type": {
+    "AgentTimeoutError": 6720,
+    "MissingTrialInferred": 155,
+    "VerifierTimeoutError": 45,
+    "DaytonaError": 17,
+    "EnvironmentStartTimeoutError": 15,
+    "RuntimeError": 9,
+    "NonZeroAgentExitCodeError": 9,
+    "RewardFileNotFoundError": 5,
+    "AgentSetupTimeoutError": 1,
+    "DownloadVerifierDirError": 1
+   },
+   "rate_by_exc_type": {
+    "AgentTimeoutError": 0.15866644629660237,
+    "MissingTrialInferred": 0.003659717139281751,
+    "VerifierTimeoutError": 0.0010624985243076052,
+    "DaytonaError": 0.0004013883314050953,
+    "EnvironmentStartTimeoutError": 0.0003541661747692017,
+    "RuntimeError": 0.00021249970486152104,
+    "NonZeroAgentExitCodeError": 0.00021249970486152104,
+    "RewardFileNotFoundError": 0.0001180553915897339,
+    "AgentSetupTimeoutError": 2.361107831794678e-05,
+    "DownloadVerifierDirError": 2.361107831794678e-05
+   },
+   "by_category": {
+    "agent_timeout": 6720,
+    "missing_inferred": 155,
+    "verifier": 50,
+    "sandbox_infra": 33,
+    "other": 9,
+    "agent_exit": 9,
+    "agent_setup": 1
+   },
+   "n_benign_exceptions_reward1": 829
+  }
+ },
+ "pass5_ranks_2core": [
+  {
+   "model_id": "claude-haiku-4.5",
+   "harness_id": "claude-code",
+   "pass5_raw": 0.1181284806773088,
+   "pass5_sem": 0.1401782895923521,
+   "rank_raw": 73,
+   "rank_sem": 74
+  },
+  {
+   "model_id": "claude-haiku-4.5",
+   "harness_id": "goose",
+   "pass5_raw": 0.1689319252795815,
+   "pass5_sem": 0.21762952488050144,
+   "rank_raw": 58,
+   "rank_sem": 55
+  },
+  {
+   "model_id": "claude-haiku-4.5",
+   "harness_id": "mini-swe-agent",
+   "pass5_raw": 0.14834954493267344,
+   "pass5_sem": 0.16737004595260388,
+   "rank_raw": 63,
+   "rank_sem": 69
+  },
+  {
+   "model_id": "claude-haiku-4.5",
+   "harness_id": "openhands",
+   "pass5_raw": 0.032940383184523817,
+   "pass5_sem": 0.08794003441220238,
+   "rank_raw": 91,
+   "rank_sem": 84
+  },
+  {
+   "model_id": "claude-haiku-4.5",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.12675567188681028,
+   "pass5_sem": 0.16400344860166288,
+   "rank_raw": 67,
+   "rank_sem": 70
+  },
+  {
+   "model_id": "claude-opus-4.1",
+   "harness_id": "claude-code",
+   "pass5_raw": 0.16322121888528138,
+   "pass5_sem": 0.19485486843885277,
+   "rank_raw": 60,
+   "rank_sem": 62
+  },
+  {
+   "model_id": "claude-opus-4.1",
+   "harness_id": "mini-swe-agent",
+   "pass5_raw": 0.18731398809523805,
+   "pass5_sem": 0.19202294287743504,
+   "rank_raw": 53,
+   "rank_sem": 63
+  },
+  {
+   "model_id": "claude-opus-4.1",
+   "harness_id": "openhands",
+   "pass5_raw": 0.1934326038245758,
+   "pass5_sem": 0.21274496912629995,
+   "rank_raw": 51,
+   "rank_sem": 59
+  },
+  {
+   "model_id": "claude-opus-4.1",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.20909715808018609,
+   "pass5_sem": 0.2422243816707717,
+   "rank_raw": 49,
+   "rank_sem": 52
+  },
+  {
+   "model_id": "claude-opus-4.5",
+   "harness_id": "claude-code",
+   "pass5_raw": 0.3114219764610389,
+   "pass5_sem": 0.35141083688446967,
+   "rank_raw": 35,
+   "rank_sem": 36
+  },
+  {
+   "model_id": "claude-opus-4.5",
+   "harness_id": "droid",
+   "pass5_raw": 0.3811175466954022,
+   "pass5_sem": 0.39909602490421453,
+   "rank_raw": 23,
+   "rank_sem": 27
+  },
+  {
+   "model_id": "claude-opus-4.5",
+   "harness_id": "goose",
+   "pass5_raw": 0.31589293553867903,
+   "pass5_sem": 0.3519749689267469,
+   "rank_raw": 33,
+   "rank_sem": 35
+  },
+  {
+   "model_id": "claude-opus-4.5",
+   "harness_id": "letta-code",
+   "pass5_raw": 0.37448161798634183,
+   "pass5_sem": 0.4003278099333241,
+   "rank_raw": 24,
+   "rank_sem": 26
+  },
+  {
+   "model_id": "claude-opus-4.5",
+   "harness_id": "openhands",
+   "pass5_raw": 0.30535139614789003,
+   "pass5_sem": 0.3454392300619435,
+   "rank_raw": 37,
+   "rank_sem": 37
+  },
+  {
+   "model_id": "claude-opus-4.5",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.3663788649140211,
+   "pass5_sem": 0.406364504352088,
+   "rank_raw": 25,
+   "rank_sem": 23
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "claude-code",
+   "pass5_raw": 0.33723405999133366,
+   "pass5_sem": 0.38099175703566873,
+   "rank_raw": 29,
+   "rank_sem": 28
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "droid",
+   "pass5_raw": 0.4449324584359606,
+   "pass5_sem": 0.45816041709428024,
+   "rank_raw": 13,
+   "rank_sem": 17
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "forge",
+   "pass5_raw": 0.5867856257086167,
+   "pass5_sem": 0.5988990973993763,
+   "rank_raw": 1,
+   "rank_sem": 1
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "judy",
+   "pass5_raw": 0.4674436212110346,
+   "pass5_sem": 0.5087654374940236,
+   "rank_raw": 10,
+   "rank_sem": 10
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "maya",
+   "pass5_raw": 0.46258147600098093,
+   "pass5_sem": 0.4687146438046192,
+   "rank_raw": 11,
+   "rank_sem": 14
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "mux",
+   "pass5_raw": 0.41885735338224434,
+   "pass5_sem": 0.45499935833102617,
+   "rank_raw": 17,
+   "rank_sem": 18
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.4146484375,
+   "pass5_sem": 0.45839407784598213,
+   "rank_raw": 18,
+   "rank_sem": 16
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "terminus-kira",
+   "pass5_raw": 0.49862078077758876,
+   "pass5_sem": 0.5484741856812169,
+   "rank_raw": 6,
+   "rank_sem": 5
+  },
+  {
+   "model_id": "claude-sonnet-4.5",
+   "harness_id": "claude-code",
+   "pass5_raw": 0.18342114906589976,
+   "pass5_sem": 0.2134918544899233,
+   "rank_raw": 55,
+   "rank_sem": 57
+  },
+  {
+   "model_id": "claude-sonnet-4.5",
+   "harness_id": "goose",
+   "pass5_raw": 0.24693536268674132,
+   "pass5_sem": 0.27264220792483657,
+   "rank_raw": 45,
+   "rank_sem": 48
+  },
+  {
+   "model_id": "claude-sonnet-4.5",
+   "harness_id": "maya",
+   "pass5_raw": 0.306256931904316,
+   "pass5_sem": 0.3073651657526306,
+   "rank_raw": 36,
+   "rank_sem": 44
+  },
+  {
+   "model_id": "claude-sonnet-4.5",
+   "harness_id": "mini-swe-agent",
+   "pass5_raw": 0.223014181998557,
+   "pass5_sem": 0.2635853865101912,
+   "rank_raw": 48,
+   "rank_sem": 49
+  },
+  {
+   "model_id": "claude-sonnet-4.5",
+   "harness_id": "openhands",
+   "pass5_raw": 0.23073992617880484,
+   "pass5_sem": 0.26183646635737623,
+   "rank_raw": 47,
+   "rank_sem": 50
+  },
+  {
+   "model_id": "claude-sonnet-4.5",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.24271415565718157,
+   "pass5_sem": 0.29915459101577624,
+   "rank_raw": 46,
+   "rank_sem": 45
+  },
+  {
+   "model_id": "gemini-2.5-flash",
+   "harness_id": "gemini-cli",
+   "pass5_raw": 0.061873212826797384,
+   "pass5_sem": 0.07075938448295985,
+   "rank_raw": 84,
+   "rank_sem": 88
+  },
+  {
+   "model_id": "gemini-2.5-flash",
+   "harness_id": "mini-swe-agent",
+   "pass5_raw": 0.06687127976190475,
+   "pass5_sem": 0.09611636735660173,
+   "rank_raw": 81,
+   "rank_sem": 82
+  },
+  {
+   "model_id": "gemini-2.5-flash",
+   "harness_id": "openhands",
+   "pass5_raw": 0.06351469137702974,
+   "pass5_sem": 0.07803591383871557,
+   "rank_raw": 82,
+   "rank_sem": 86
+  },
+  {
+   "model_id": "gemini-2.5-flash",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.0712529543067227,
+   "pass5_sem": 0.09022124474789915,
+   "rank_raw": 80,
+   "rank_sem": 83
+  },
+  {
+   "model_id": "gemini-2.5-pro",
+   "harness_id": "gemini-cli",
+   "pass5_raw": 0.06305911717884828,
+   "pass5_sem": 0.10914437768203213,
+   "rank_raw": 83,
+   "rank_sem": 80
+  },
+  {
+   "model_id": "gemini-2.5-pro",
+   "harness_id": "mini-swe-agent",
+   "pass5_raw": 0.12182020660558232,
+   "pass5_sem": 0.14402041393570536,
+   "rank_raw": 70,
+   "rank_sem": 73
+  },
+  {
+   "model_id": "gemini-2.5-pro",
+   "harness_id": "openhands",
+   "pass5_raw": 0.04392615397048332,
+   "pass5_sem": 0.055029915172998045,
+   "rank_raw": 87,
+   "rank_sem": 89
+  },
+  {
+   "model_id": "gemini-2.5-pro",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.15327092561830932,
+   "pass5_sem": 0.1816461224448597,
+   "rank_raw": 61,
+   "rank_sem": 64
+  },
+  {
+   "model_id": "gemini-3-flash-preview",
+   "harness_id": "gemini-cli",
+   "pass5_raw": 0.2570129372000738,
+   "pass5_sem": 0.2813829300191491,
+   "rank_raw": 41,
+   "rank_sem": 46
+  },
+  {
+   "model_id": "gemini-3-flash-preview",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.2783144768323996,
+   "pass5_sem": 0.31229967247315593,
+   "rank_raw": 38,
+   "rank_sem": 41
+  },
+  {
+   "model_id": "gemini-3-pro-preview",
+   "harness_id": "ante",
+   "pass5_raw": 0.3942470651455027,
+   "pass5_sem": 0.4118802453931764,
+   "rank_raw": 19,
+   "rank_sem": 21
+  },
+  {
+   "model_id": "gemini-3-pro-preview",
+   "harness_id": "codebrain-1",
+   "pass5_raw": 0.3842690587370005,
+   "pass5_sem": 0.40621178203680897,
+   "rank_raw": 21,
+   "rank_sem": 24
+  },
+  {
+   "model_id": "gemini-3-pro-preview",
+   "harness_id": "droid",
+   "pass5_raw": 0.3474853907504013,
+   "pass5_sem": 0.35452249281032633,
+   "rank_raw": 28,
+   "rank_sem": 34
+  },
+  {
+   "model_id": "gemini-3-pro-preview",
+   "harness_id": "letta-code",
+   "pass5_raw": 0.3140620367519613,
+   "pass5_sem": 0.33366624831805325,
+   "rank_raw": 34,
+   "rank_sem": 39
+  },
+  {
+   "model_id": "gemini-3-pro-preview",
+   "harness_id": "opensage",
+   "pass5_raw": 0.4267937466179653,
+   "pass5_sem": 0.4320792326163419,
+   "rank_raw": 15,
+   "rank_sem": 20
+  },
+  {
+   "model_id": "gemini-3-pro-preview",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.3556826636904762,
+   "pass5_sem": 0.3710677630427171,
+   "rank_raw": 27,
+   "rank_sem": 32
+  },
+  {
+   "model_id": "gemini-3.1-pro-preview",
+   "harness_id": "ante",
+   "pass5_raw": 0.461664587710084,
+   "pass5_sem": 0.5326026895133052,
+   "rank_raw": 12,
+   "rank_sem": 8
+  },
+  {
+   "model_id": "gemini-3.1-pro-preview",
+   "harness_id": "forge",
+   "pass5_raw": 0.5503401100023342,
+   "pass5_sem": 0.575513265201914,
+   "rank_raw": 2,
+   "rank_sem": 3
+  },
+  {
+   "model_id": "gemini-3.1-pro-preview",
+   "harness_id": "gemini-cli",
+   "pass5_raw": 0.35668311595471525,
+   "pass5_sem": 0.4108289930555555,
+   "rank_raw": 26,
+   "rank_sem": 22
+  },
+  {
+   "model_id": "gemini-3.1-pro-preview",
+   "harness_id": "judy",
+   "pass5_raw": 0.5147728059246954,
+   "pass5_sem": 0.5888204141576688,
+   "rank_raw": 4,
+   "rank_sem": 2
+  },
+  {
+   "model_id": "gemini-3.1-pro-preview",
+   "harness_id": "terminus-kira",
+   "pass5_raw": 0.478251026670358,
+   "pass5_sem": 0.5076592925203026,
+   "rank_raw": 7,
+   "rank_sem": 11
+  },
+  {
+   "model_id": "glm-4.7",
+   "harness_id": "claude-code",
+   "pass5_raw": 0.18987566380718954,
+   "pass5_sem": 0.19651628880718955,
+   "rank_raw": 52,
+   "rank_sem": 61
+  },
+  {
+   "model_id": "glm-4.7",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.19573982464607464,
+   "pass5_sem": 0.2786197539615508,
+   "rank_raw": 50,
+   "rank_sem": 47
+  },
+  {
+   "model_id": "gpt-5",
+   "harness_id": "codex",
+   "pass5_raw": 0.2679551956441491,
+   "pass5_sem": 0.3121714150170727,
+   "rank_raw": 40,
+   "rank_sem": 42
+  },
+  {
+   "model_id": "gpt-5",
+   "harness_id": "mini-swe-agent",
+   "pass5_raw": 0.16345183301033592,
+   "pass5_sem": 0.2130940304598099,
+   "rank_raw": 59,
+   "rank_sem": 58
+  },
+  {
+   "model_id": "gpt-5",
+   "harness_id": "openhands",
+   "pass5_raw": 0.2562505710891813,
+   "pass5_sem": 0.36520796212536544,
+   "rank_raw": 42,
+   "rank_sem": 33
+  },
+  {
+   "model_id": "gpt-5",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.17850167410714285,
+   "pass5_sem": 0.24315156482514882,
+   "rank_raw": 56,
+   "rank_sem": 51
+  },
+  {
+   "model_id": "gpt-5-codex",
+   "harness_id": "codex",
+   "pass5_raw": 0.25380999075298843,
+   "pass5_sem": 0.34191447203238284,
+   "rank_raw": 43,
+   "rank_sem": 38
+  },
+  {
+   "model_id": "gpt-5-codex",
+   "harness_id": "mini-swe-agent",
+   "pass5_raw": 0.24759973099816848,
+   "pass5_sem": 0.3306731246184371,
+   "rank_raw": 44,
+   "rank_sem": 40
+  },
+  {
+   "model_id": "gpt-5-codex",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.274741984895484,
+   "pass5_sem": 0.3797830385088307,
+   "rank_raw": 39,
+   "rank_sem": 29
+  },
+  {
+   "model_id": "gpt-5-mini",
+   "harness_id": "codex",
+   "pass5_raw": 0.13515526357323232,
+   "pass5_sem": 0.17491530821608944,
+   "rank_raw": 65,
+   "rank_sem": 67
+  },
+  {
+   "model_id": "gpt-5-mini",
+   "harness_id": "mini-swe-agent",
+   "pass5_raw": 0.08762182370580808,
+   "pass5_sem": 0.10400513928345957,
+   "rank_raw": 79,
+   "rank_sem": 81
+  },
+  {
+   "model_id": "gpt-5-mini",
+   "harness_id": "openhands",
+   "pass5_raw": 0.15020723014584622,
+   "pass5_sem": 0.22453680217352096,
+   "rank_raw": 62,
+   "rank_sem": 54
+  },
+  {
+   "model_id": "gpt-5-mini",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.11613382006448411,
+   "pass5_sem": 0.15860150049603172,
+   "rank_raw": 75,
+   "rank_sem": 71
+  },
+  {
+   "model_id": "gpt-5-nano",
+   "harness_id": "codex",
+   "pass5_raw": 0.0351947412274835,
+   "pass5_sem": 0.04327006141876226,
+   "rank_raw": 90,
+   "rank_sem": 92
+  },
+  {
+   "model_id": "gpt-5-nano",
+   "harness_id": "mini-swe-agent",
+   "pass5_raw": 0.01566418790128411,
+   "pass5_sem": 0.01803244340222044,
+   "rank_raw": 93,
+   "rank_sem": 93
+  },
+  {
+   "model_id": "gpt-5-nano",
+   "harness_id": "openhands",
+   "pass5_raw": 0.03553060957545119,
+   "pass5_sem": 0.12334765794873886,
+   "rank_raw": 89,
+   "rank_sem": 78
+  },
+  {
+   "model_id": "gpt-5-nano",
+   "harness_id": "spoox-o-m",
+   "pass5_raw": 0.098859126984127,
+   "pass5_sem": 0.1793079471371882,
+   "rank_raw": 76,
+   "rank_sem": 65
+  },
+  {
+   "model_id": "gpt-5-nano",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.02686277636054422,
+   "pass5_sem": 0.0815459582270408,
+   "rank_raw": 92,
+   "rank_sem": 85
+  },
+  {
+   "model_id": "gpt-5.1-codex",
+   "harness_id": "codex",
+   "pass5_raw": 0.3343284970238095,
+   "pass5_sem": 0.37909827993697476,
+   "rank_raw": 31,
+   "rank_sem": 30
+  },
+  {
+   "model_id": "gpt-5.1-codex",
+   "harness_id": "letta-code",
+   "pass5_raw": 0.316223190665155,
+   "pass5_sem": 0.37772891274565384,
+   "rank_raw": 32,
+   "rank_sem": 31
+  },
+  {
+   "model_id": "gpt-5.1-codex",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.1872585667400522,
+   "pass5_sem": 0.3099022036040443,
+   "rank_raw": 54,
+   "rank_sem": 43
+  },
+  {
+   "model_id": "gpt-5.2",
+   "harness_id": "codex",
+   "pass5_raw": 0.38227979517518385,
+   "pass5_sem": 0.4643359979916763,
+   "rank_raw": 22,
+   "rank_sem": 15
+  },
+  {
+   "model_id": "gpt-5.2",
+   "harness_id": "droid",
+   "pass5_raw": 0.3892507568760263,
+   "pass5_sem": 0.43620032199302133,
+   "rank_raw": 20,
+   "rank_sem": 19
+  },
+  {
+   "model_id": "gpt-5.2",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.3361011215828924,
+   "pass5_sem": 0.40248412009479717,
+   "rank_raw": 30,
+   "rank_sem": 25
+  },
+  {
+   "model_id": "gpt-5.3-codex",
+   "harness_id": "codebrain-1",
+   "pass5_raw": 0.44081525240603897,
+   "pass5_sem": 0.4733072025805053,
+   "rank_raw": 14,
+   "rank_sem": 13
+  },
+  {
+   "model_id": "gpt-5.3-codex",
+   "harness_id": "droid",
+   "pass5_raw": 0.5110352971681096,
+   "pass5_sem": 0.5354432825746301,
+   "rank_raw": 5,
+   "rank_sem": 7
+  },
+  {
+   "model_id": "gpt-5.3-codex",
+   "harness_id": "mux",
+   "pass5_raw": 0.4733044733044732,
+   "pass5_sem": 0.5130539490891053,
+   "rank_raw": 8,
+   "rank_sem": 9
+  },
+  {
+   "model_id": "gpt-5.3-codex",
+   "harness_id": "opensage",
+   "pass5_raw": 0.5265160691214469,
+   "pass5_sem": 0.5616623155742432,
+   "rank_raw": 3,
+   "rank_sem": 4
+  },
+  {
+   "model_id": "gpt-5.3-codex",
+   "harness_id": "spoox-o-m",
+   "pass5_raw": 0.47024990551776263,
+   "pass5_sem": 0.5470357305248487,
+   "rank_raw": 9,
+   "rank_sem": 6
+  },
+  {
+   "model_id": "gpt-5.3-codex",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.4222851064937292,
+   "pass5_sem": 0.49949784440525186,
+   "rank_raw": 16,
+   "rank_sem": 12
+  },
+  {
+   "model_id": "gpt-oss-120b",
+   "harness_id": "mini-swe-agent",
+   "pass5_raw": 0.05075146719502408,
+   "pass5_sem": 0.05414931948903157,
+   "rank_raw": 86,
+   "rank_sem": 90
+  },
+  {
+   "model_id": "gpt-oss-120b",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.059661794570497334,
+   "pass5_sem": 0.07194401218633595,
+   "rank_raw": 85,
+   "rank_sem": 87
+  },
+  {
+   "model_id": "gpt-oss-20b",
+   "harness_id": "mini-swe-agent",
+   "pass5_raw": 0.007797347344836812,
+   "pass5_sem": 0.007819292569555913,
+   "rank_raw": 94,
+   "rank_sem": 94
+  },
+  {
+   "model_id": "gpt-oss-20b",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.0031860476251276814,
+   "pass5_sem": 0.005485973676370447,
+   "rank_raw": 95,
+   "rank_sem": 95
+  },
+  {
+   "model_id": "grok-4",
+   "harness_id": "mini-swe-agent",
+   "pass5_raw": 0.12231079931972787,
+   "pass5_sem": 0.19914866337159862,
+   "rank_raw": 69,
+   "rank_sem": 60
+  },
+  {
+   "model_id": "grok-4",
+   "harness_id": "openhands",
+   "pass5_raw": 0.12269428201151353,
+   "pass5_sem": 0.23062212249189584,
+   "rank_raw": 68,
+   "rank_sem": 53
+  },
+  {
+   "model_id": "grok-4",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.09816066066066065,
+   "pass5_sem": 0.17880938974688976,
+   "rank_raw": 77,
+   "rank_sem": 66
+  },
+  {
+   "model_id": "grok-code-fast-1",
+   "harness_id": "mini-swe-agent",
+   "pass5_raw": 0.11705116172889611,
+   "pass5_sem": 0.13041733250473483,
+   "rank_raw": 74,
+   "rank_sem": 76
+  },
+  {
+   "model_id": "grok-code-fast-1",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.038662644863816736,
+   "pass5_sem": 0.04463061488207973,
+   "rank_raw": 88,
+   "rank_sem": 91
+  },
+  {
+   "model_id": "kimi-k2-instruct-0905",
+   "harness_id": "openhands",
+   "pass5_raw": 0.12130985206582633,
+   "pass5_sem": 0.1369099592962185,
+   "rank_raw": 72,
+   "rank_sem": 75
+  },
+  {
+   "model_id": "kimi-k2-instruct-0905",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.13518988682506125,
+   "pass5_sem": 0.15724908481880684,
+   "rank_raw": 64,
+   "rank_sem": 72
+  },
+  {
+   "model_id": "minimax-m2.1",
+   "harness_id": "claude-code",
+   "pass5_raw": 0.17734186137338076,
+   "pass5_sem": 0.21494031939883232,
+   "rank_raw": 57,
+   "rank_sem": 56
+  },
+  {
+   "model_id": "minimax-m2.1",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.13493498769106407,
+   "pass5_sem": 0.16885747354497355,
+   "rank_raw": 66,
+   "rank_sem": 68
+  },
+  {
+   "model_id": "qwen3-coder-480b-a35b",
+   "harness_id": "openhands",
+   "pass5_raw": 0.1217094638242894,
+   "pass5_sem": 0.12793599604328165,
+   "rank_raw": 71,
+   "rank_sem": 77
+  },
+  {
+   "model_id": "qwen3-coder-480b-a35b",
+   "harness_id": "terminus-2",
+   "pass5_raw": 0.09087446068857705,
+   "pass5_sem": 0.11045493484205768,
+   "rank_raw": 78,
+   "rank_sem": 79
+  }
+ ],
+ "rho_by_pair_2core": [
+  {
+   "model_id": "claude-haiku-4.5",
+   "harness_id": "claude-code",
+   "abort_rate": 0.11011235955056176,
+   "mu_sem": 0.3055555555555556,
+   "rho_raw": 0.5661971830985916,
+   "rho_sem": 0.6114967517269609,
+   "rho_raw_theory": 0.5190173047065255
+  },
+  {
+   "model_id": "claude-haiku-4.5",
+   "harness_id": "goose",
+   "abort_rate": 0.10337078651685394,
+   "mu_sem": 0.39598997493734334,
+   "rho_raw": 0.581175012175145,
+   "rho_sem": 0.6792176343340314,
+   "rho_raw_theory": 0.5703534838832808
+  },
+  {
+   "model_id": "claude-haiku-4.5",
+   "harness_id": "mini-swe-agent",
+   "abort_rate": 0.07640449438202246,
+   "mu_sem": 0.32116788321167883,
+   "rho_raw": 0.6527946389549848,
+   "rho_sem": 0.6916017763300026,
+   "rho_raw_theory": 0.6164757047797786
+  },
+  {
+   "model_id": "claude-haiku-4.5",
+   "harness_id": "openhands",
+   "abort_rate": 0.4426966292134832,
+   "mu_sem": 0.25,
+   "rho_raw": 0.28195998643608017,
+   "rho_sem": 0.37067158557708574,
+   "rho_raw_theory": 0.1800128326823445
+  },
+  {
+   "model_id": "claude-haiku-4.5",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.1685393258426966,
+   "mu_sem": 0.33783783783783783,
+   "rho_raw": 0.5360514159469775,
+   "rho_sem": 0.5935490764345422,
+   "rho_raw_theory": 0.4544360116451964
+  },
+  {
+   "model_id": "claude-opus-4.1",
+   "harness_id": "claude-code",
+   "abort_rate": 0.10786516853932582,
+   "mu_sem": 0.38287153652392947,
+   "rho_raw": 0.5834835917778581,
+   "rho_sem": 0.6459875716039863,
+   "rho_raw_theory": 0.5401602561193742
+  },
+  {
+   "model_id": "claude-opus-4.1",
+   "harness_id": "mini-swe-agent",
+   "abort_rate": 0.06966292134831464,
+   "mu_sem": 0.37681159420289856,
+   "rho_raw": 0.681897050318103,
+   "rho_sem": 0.6788582411309663,
+   "rho_raw_theory": 0.6060395370650149
+  },
+  {
+   "model_id": "claude-opus-4.1",
+   "harness_id": "openhands",
+   "abort_rate": 0.11685393258426968,
+   "mu_sem": 0.4173027989821883,
+   "rho_raw": 0.6407889580702747,
+   "rho_sem": 0.6452582171916885,
+   "rho_raw_theory": 0.525851002622408
+  },
+  {
+   "model_id": "claude-opus-4.1",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.15505617977528086,
+   "mu_sem": 0.449468085106383,
+   "rho_raw": 0.6641004687970411,
+   "rho_sem": 0.7021772343210106,
+   "rho_raw_theory": 0.5266329257407579
+  },
+  {
+   "model_id": "claude-opus-4.5",
+   "harness_id": "claude-code",
+   "abort_rate": 0.08764044943820226,
+   "mu_sem": 0.5714285714285714,
+   "rho_raw": 0.705381056732408,
+   "rho_sem": 0.7670423396309523,
+   "rho_raw_theory": 0.6265979675858483
+  },
+  {
+   "model_id": "claude-opus-4.5",
+   "harness_id": "droid",
+   "abort_rate": 0.06516853932584266,
+   "mu_sem": 0.6754807692307693,
+   "rho_raw": 0.6407889580702748,
+   "rho_sem": 0.6360574199389927,
+   "rho_raw_theory": 0.5235838517790489
+  },
+  {
+   "model_id": "claude-opus-4.5",
+   "harness_id": "goose",
+   "abort_rate": 0.08764044943820226,
+   "mu_sem": 0.5886699507389163,
+   "rho_raw": 0.6638415777035287,
+   "rho_sem": 0.709801876796138,
+   "rho_raw_theory": 0.575421909829879
+  },
+  {
+   "model_id": "claude-opus-4.5",
+   "harness_id": "letta-code",
+   "abort_rate": 0.10786516853932582,
+   "mu_sem": 0.6624685138539043,
+   "rho_raw": 0.7235370502241028,
+   "rho_sem": 0.7319372775790514,
+   "rho_raw_theory": 0.5388988747010599
+  },
+  {
+   "model_id": "claude-opus-4.5",
+   "harness_id": "openhands",
+   "abort_rate": 0.1573033707865169,
+   "mu_sem": 0.616,
+   "rho_raw": 0.6159311436807277,
+   "rho_sem": 0.6191719814279555,
+   "rho_raw_theory": 0.4166390903066616
+  },
+  {
+   "model_id": "claude-opus-4.5",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.14831460674157304,
+   "mu_sem": 0.6781002638522428,
+   "rho_raw": 0.6986551552382534,
+   "rho_sem": 0.7116825697867223,
+   "rho_raw_theory": 0.4618365612445751
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "claude-code",
+   "abort_rate": 0.11685393258426968,
+   "mu_sem": 0.6564885496183206,
+   "rho_raw": 0.6018472291562657,
+   "rho_sem": 0.6279759464049578,
+   "rho_raw_theory": 0.45335161906240273
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "droid",
+   "abort_rate": 0.05842696629213484,
+   "mu_sem": 0.7422434367541766,
+   "rho_raw": 0.6664099354962935,
+   "rho_sem": 0.6477395054568846,
+   "rho_raw_theory": 0.5220587058906234
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "forge",
+   "abort_rate": 0.07191011235955058,
+   "mu_sem": 0.8813559322033898,
+   "rho_raw": 0.7756933115823818,
+   "rho_sem": 0.730773164440225,
+   "rho_raw_theory": 0.44207265503174115
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "judy",
+   "abort_rate": 0.1348314606741573,
+   "mu_sem": 0.8311688311688312,
+   "rho_raw": 0.5914885074776673,
+   "rho_sem": 0.49996518313303717,
+   "rho_raw_theory": 0.2599818952291793
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "maya",
+   "abort_rate": 0.024719101123595544,
+   "mu_sem": 0.7373271889400922,
+   "rho_raw": 0.7353648757016841,
+   "rho_sem": 0.7374713083762721,
+   "rho_raw_theory": 0.67257383323916
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "mux",
+   "abort_rate": 0.08089887640449434,
+   "mu_sem": 0.7237163814180929,
+   "rho_raw": 0.6697898662785409,
+   "rho_sem": 0.7086927447273087,
+   "rho_raw_theory": 0.5374649674777577
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.16404494382022472,
+   "mu_sem": 0.7526881720430108,
+   "rho_raw": 0.6512789334259782,
+   "rho_sem": 0.6125982615449196,
+   "rho_raw_theory": 0.34156993977050065
+  },
+  {
+   "model_id": "claude-opus-4.6",
+   "harness_id": "terminus-kira",
+   "abort_rate": 0.1348314606741573,
+   "mu_sem": 0.8597402597402597,
+   "rho_raw": 0.6549340706082519,
+   "rho_sem": 0.6060133977255023,
+   "rho_raw_theory": 0.28705897786997486
+  },
+  {
+   "model_id": "claude-sonnet-4.5",
+   "harness_id": "claude-code",
+   "abort_rate": 0.10561797752808988,
+   "mu_sem": 0.43467336683417085,
+   "rho_raw": 0.5776090110077652,
+   "rho_sem": 0.6187584185032934,
+   "rho_raw_theory": 0.5118406035413272
+  },
+  {
+   "model_id": "claude-sonnet-4.5",
+   "harness_id": "goose",
+   "abort_rate": 0.07640449438202246,
+   "mu_sem": 0.46715328467153283,
+   "rho_raw": 0.6866096866096866,
+   "rho_sem": 0.7271453291600984,
+   "rho_raw_theory": 0.6294261940160536
+  },
+  {
+   "model_id": "claude-sonnet-4.5",
+   "harness_id": "maya",
+   "abort_rate": 0.053932584269662964,
+   "mu_sem": 0.4513064133016627,
+   "rho_raw": 1.0,
+   "rho_sem": 1.0,
+   "rho_raw_theory": 0.9058823529411764
+  },
+  {
+   "model_id": "claude-sonnet-4.5",
+   "harness_id": "mini-swe-agent",
+   "abort_rate": 0.12134831460674156,
+   "mu_sem": 0.48081841432225064,
+   "rho_raw": 0.6253530486791826,
+   "rho_sem": 0.681712128262181,
+   "rho_raw_theory": 0.538473004035886
+  },
+  {
+   "model_id": "claude-sonnet-4.5",
+   "harness_id": "openhands",
+   "abort_rate": 0.15505617977528086,
+   "mu_sem": 0.5,
+   "rho_raw": 0.6345211396295374,
+   "rho_sem": 0.6521990727048946,
+   "rho_raw_theory": 0.47709504151175175
+  },
+  {
+   "model_id": "claude-sonnet-4.5",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.21573033707865163,
+   "mu_sem": 0.5444126074498568,
+   "rho_raw": 0.6401060217013169,
+   "rho_sem": 0.6857900611185638,
+   "rho_raw_theory": 0.4276102734033398
+  },
+  {
+   "model_id": "gemini-2.5-flash",
+   "harness_id": "gemini-cli",
+   "abort_rate": 0.16629213483146066,
+   "mu_sem": 0.18328840970350405,
+   "rho_raw": 0.5432824128476302,
+   "rho_sem": 0.5472753471823464,
+   "rho_raw_theory": 0.43985259999005555
+  },
+  {
+   "model_id": "gemini-2.5-flash",
+   "harness_id": "mini-swe-agent",
+   "abort_rate": 0.202247191011236,
+   "mu_sem": 0.2140845070422535,
+   "rho_raw": 0.4956297463820031,
+   "rho_sem": 0.5503185298551961,
+   "rho_raw_theory": 0.4160944981831971
+  },
+  {
+   "model_id": "gemini-2.5-flash",
+   "harness_id": "openhands",
+   "abort_rate": 0.17528089887640452,
+   "mu_sem": 0.1989100817438692,
+   "rho_raw": 0.5199349064279902,
+   "rho_sem": 0.5386621171411742,
+   "rho_raw_theory": 0.42571683451479897
+  },
+  {
+   "model_id": "gemini-2.5-flash",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.22022471910112362,
+   "mu_sem": 0.21613832853025935,
+   "rho_raw": 0.5382499819063473,
+   "rho_sem": 0.5727598418097006,
+   "rho_raw_theory": 0.42105588370875285
+  },
+  {
+   "model_id": "gemini-2.5-pro",
+   "harness_id": "gemini-cli",
+   "abort_rate": 0.2359550561797753,
+   "mu_sem": 0.2529411764705882,
+   "rho_raw": 0.40536667969258816,
+   "rho_sem": 0.4908544503179882,
+   "rho_raw_theory": 0.3472897782194123
+  },
+  {
+   "model_id": "gemini-2.5-pro",
+   "harness_id": "mini-swe-agent",
+   "abort_rate": 0.14831460674157304,
+   "mu_sem": 0.30606860158311344,
+   "rho_raw": 0.6124112542729424,
+   "rho_sem": 0.6322287649207244,
+   "rho_raw_theory": 0.5053986783408831
+  },
+  {
+   "model_id": "gemini-2.5-pro",
+   "harness_id": "openhands",
+   "abort_rate": 0.10786516853932582,
+   "mu_sem": 0.18387909319899245,
+   "rho_raw": 0.3644444444444445,
+   "rho_sem": 0.38701530380575305,
+   "rho_raw_theory": 0.33707784525017204
+  },
+  {
+   "model_id": "gemini-2.5-pro",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.1573033707865169,
+   "mu_sem": 0.38666666666666666,
+   "rho_raw": 0.5276354065660065,
+   "rho_sem": 0.5541528529220056,
+   "rho_raw_theory": 0.42485052057353745
+  },
+  {
+   "model_id": "gemini-3-flash-preview",
+   "harness_id": "gemini-cli",
+   "abort_rate": 0.12584269662921344,
+   "mu_sem": 0.5424164524421594,
+   "rho_raw": 0.5750650618087182,
+   "rho_sem": 0.5625507033456077,
+   "rho_raw_theory": 0.4279231845962316
+  },
+  {
+   "model_id": "gemini-3-flash-preview",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.101123595505618,
+   "mu_sem": 0.575,
+   "rho_raw": 0.5488141650422353,
+   "rho_sem": 0.5775165267626673,
+   "rho_raw_theory": 0.4566409746495509
+  },
+  {
+   "model_id": "gemini-3-pro-preview",
+   "harness_id": "ante",
+   "abort_rate": 0.06292134831460672,
+   "mu_sem": 0.6906474820143885,
+   "rho_raw": 0.6338703235254959,
+   "rho_sem": 0.6319437121732577,
+   "rho_raw_theory": 0.5192403749703838
+  },
+  {
+   "model_id": "gemini-3-pro-preview",
+   "harness_id": "codebrain-1",
+   "abort_rate": 0.07191011235955058,
+   "mu_sem": 0.6707021791767555,
+   "rho_raw": 0.668074834037417,
+   "rho_sem": 0.6800459231571924,
+   "rho_raw_theory": 0.5505133663653462
+  },
+  {
+   "model_id": "gemini-3-pro-preview",
+   "harness_id": "droid",
+   "abort_rate": 0.024719101123595544,
+   "mu_sem": 0.6267281105990783,
+   "rho_raw": 0.6247014670760833,
+   "rho_sem": 0.6257664291442114,
+   "rho_raw_theory": 0.5859778122622094
+  },
+  {
+   "model_id": "gemini-3-pro-preview",
+   "harness_id": "letta-code",
+   "abort_rate": 0.06067415730337078,
+   "mu_sem": 0.5956937799043063,
+   "rho_raw": 0.588252231500144,
+   "rho_sem": 0.5983674635240998,
+   "rho_raw_theory": 0.515939292528433
+  },
+  {
+   "model_id": "gemini-3-pro-preview",
+   "harness_id": "opensage",
+   "abort_rate": 0.053932584269662964,
+   "mu_sem": 0.6888361045130641,
+   "rho_raw": 0.7842271855913691,
+   "rho_sem": 0.7648064991441734,
+   "rho_raw_theory": 0.6463848476637852
+  },
+  {
+   "model_id": "gemini-3-pro-preview",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.0786516853932584,
+   "mu_sem": 0.6170731707317073,
+   "rho_raw": 0.7139318885448916,
+   "rho_sem": 0.711288067743343,
+   "rho_raw_theory": 0.5816261803942961
+  },
+  {
+   "model_id": "gemini-3.1-pro-preview",
+   "harness_id": "ante",
+   "abort_rate": 0.12808988764044948,
+   "mu_sem": 0.845360824742268,
+   "rho_raw": 0.5394599120787106,
+   "rho_sem": 0.5364216903637803,
+   "rho_raw_theory": 0.27508804634040007
+  },
+  {
+   "model_id": "gemini-3.1-pro-preview",
+   "harness_id": "forge",
+   "abort_rate": 0.08089887640449434,
+   "mu_sem": 0.8533007334963325,
+   "rho_raw": 0.7762890297882523,
+   "rho_sem": 0.783071204812627,
+   "rho_raw_theory": 0.48941950300789205
+  },
+  {
+   "model_id": "gemini-3.1-pro-preview",
+   "harness_id": "gemini-cli",
+   "abort_rate": 0.13932584269662918,
+   "mu_sem": 0.6945169712793734,
+   "rho_raw": 0.6011972513806334,
+   "rho_sem": 0.63251248921861,
+   "rho_raw_theory": 0.4134299510535048
+  },
+  {
+   "model_id": "gemini-3.1-pro-preview",
+   "harness_id": "judy",
+   "abort_rate": 0.13258426966292136,
+   "mu_sem": 0.9248704663212435,
+   "rho_raw": 0.5005435825286181,
+   "rho_sem": 0.3061764257836097,
+   "rho_raw_theory": 0.10089904940596231
+  },
+  {
+   "model_id": "gemini-3.1-pro-preview",
+   "harness_id": "terminus-kira",
+   "abort_rate": 0.08089887640449434,
+   "mu_sem": 0.8141809290953546,
+   "rho_raw": 0.5974165769644779,
+   "rho_sem": 0.5770338516624908,
+   "rho_raw_theory": 0.3915586850566903
+  },
+  {
+   "model_id": "glm-4.7",
+   "harness_id": "claude-code",
+   "abort_rate": 0.10561797752808988,
+   "mu_sem": 0.37185929648241206,
+   "rho_raw": 0.6888118269757255,
+   "rho_sem": 0.6863394080223275,
+   "rho_raw_theory": 0.5777267744295685
+  },
+  {
+   "model_id": "glm-4.7",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.35730337078651686,
+   "mu_sem": 0.513986013986014,
+   "rho_raw": 0.6220450797141287,
+   "rho_sem": 0.6964704247133354,
+   "rho_raw_theory": 0.32486372159447524
+  },
+  {
+   "model_id": "gpt-5",
+   "harness_id": "codex",
+   "abort_rate": 0.15280898876404492,
+   "mu_sem": 0.5755968169761273,
+   "rho_raw": 0.6117804551539491,
+   "rho_sem": 0.6505751753599563,
+   "rho_raw_theory": 0.4565439827087414
+  },
+  {
+   "model_id": "gpt-5",
+   "harness_id": "mini-swe-agent",
+   "abort_rate": 0.17752808988764046,
+   "mu_sem": 0.412568306010929,
+   "rho_raw": 0.5671641791044776,
+   "rho_sem": 0.6442804002377143,
+   "rho_raw_theory": 0.47115743554798833
+  },
+  {
+   "model_id": "gpt-5",
+   "harness_id": "openhands",
+   "abort_rate": 0.3258426966292135,
+   "mu_sem": 0.65,
+   "rho_raw": 0.5832475394308776,
+   "rho_sem": 0.6475031628748144,
+   "rho_raw_theory": 0.271951328407422
+  },
+  {
+   "model_id": "gpt-5",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.2853932584269663,
+   "mu_sem": 0.49056603773584906,
+   "rho_raw": 0.5393799002138275,
+   "rho_sem": 0.5672742529485805,
+   "rho_raw_theory": 0.3179876435213496
+  },
+  {
+   "model_id": "gpt-5-codex",
+   "harness_id": "codex",
+   "abort_rate": 0.2876404494382022,
+   "mu_sem": 0.6088328075709779,
+   "rho_raw": 0.6460396039603961,
+   "rho_sem": 0.7425260237887407,
+   "rho_raw_theory": 0.3653699482135073
+  },
+  {
+   "model_id": "gpt-5-codex",
+   "harness_id": "mini-swe-agent",
+   "abort_rate": 0.28988764044943816,
+   "mu_sem": 0.5822784810126582,
+   "rho_raw": 0.6369030209334393,
+   "rho_sem": 0.7011094531213468,
+   "rho_raw_theory": 0.3545840912337846
+  },
+  {
+   "model_id": "gpt-5-codex",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.3370786516853933,
+   "mu_sem": 0.6542372881355932,
+   "rho_raw": 0.6187175043327557,
+   "rho_sem": 0.6727490182822757,
+   "rho_raw_theory": 0.2723031740666354
+  },
+  {
+   "model_id": "gpt-5-mini",
+   "harness_id": "codex",
+   "abort_rate": 0.14382022471910116,
+   "mu_sem": 0.36220472440944884,
+   "rho_raw": 0.5254124786648966,
+   "rho_sem": 0.5831886502304927,
+   "rho_raw_theory": 0.46161186321175807
+  },
+  {
+   "model_id": "gpt-5-mini",
+   "harness_id": "mini-swe-agent",
+   "abort_rate": 0.10786516853932582,
+   "mu_sem": 0.24937027707808565,
+   "rho_raw": 0.5420966228893058,
+   "rho_sem": 0.5714471646097294,
+   "rho_raw_theory": 0.49217125738063394
+  },
+  {
+   "model_id": "gpt-5-mini",
+   "harness_id": "openhands",
+   "abort_rate": 0.37303370786516854,
+   "mu_sem": 0.4659498207885305,
+   "rho_raw": 0.5793499043977055,
+   "rho_sem": 0.6500289872906576,
+   "rho_raw_theory": 0.30747402890891423
+  },
+  {
+   "model_id": "gpt-5-mini",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.3191011235955056,
+   "mu_sem": 0.35313531353135313,
+   "rho_raw": 0.597047233168674,
+   "rho_sem": 0.6401730406445608,
+   "rho_raw_theory": 0.37122460345069214
+  },
+  {
+   "model_id": "gpt-5-nano",
+   "harness_id": "codex",
+   "abort_rate": 0.07415730337078652,
+   "mu_sem": 0.12378640776699029,
+   "rho_raw": 0.41664998999399644,
+   "rho_sem": 0.45080679910776417,
+   "rho_raw_theory": 0.413048869233256
+  },
+  {
+   "model_id": "gpt-5-nano",
+   "harness_id": "mini-swe-agent",
+   "abort_rate": 0.03146067415730336,
+   "mu_sem": 0.07192575406032482,
+   "rho_raw": 0.3447248785076031,
+   "rho_sem": 0.3625318291334914,
+   "rho_raw_theory": 0.35027229867970183
+  },
+  {
+   "model_id": "gpt-5-nano",
+   "harness_id": "openhands",
+   "abort_rate": 0.5932584269662922,
+   "mu_sem": 0.2430939226519337,
+   "rho_raw": 0.4234275296262534,
+   "rho_sem": 0.7275294231768524,
+   "rho_raw_theory": 0.2485574338534384
+  },
+  {
+   "model_id": "gpt-5-nano",
+   "harness_id": "spoox-o-m",
+   "abort_rate": 0.48539325842696635,
+   "mu_sem": 0.42358078602620086,
+   "rho_raw": 0.4695481335952849,
+   "rho_sem": 0.4962152299283572,
+   "rho_raw_theory": 0.1882195699728251
+  },
+  {
+   "model_id": "gpt-5-nano",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.5280898876404494,
+   "mu_sem": 0.16666666666666666,
+   "rho_raw": 0.4453004622496148,
+   "rho_sem": 0.6687192118226601,
+   "rho_raw_theory": 0.2854289318755257
+  },
+  {
+   "model_id": "gpt-5.1-codex",
+   "harness_id": "codex",
+   "abort_rate": 0.12584269662921344,
+   "mu_sem": 0.6606683804627249,
+   "rho_raw": 0.5932527317296106,
+   "rho_sem": 0.6198122117780086,
+   "rho_raw_theory": 0.4351872976313679
+  },
+  {
+   "model_id": "gpt-5.1-codex",
+   "harness_id": "letta-code",
+   "abort_rate": 0.19999999999999996,
+   "mu_sem": 0.6685393258426966,
+   "rho_raw": 0.6281059063136456,
+   "rho_sem": 0.6463852400677184,
+   "rho_raw_theory": 0.3684708131786994
+  },
+  {
+   "model_id": "gpt-5.1-codex",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.3775280898876404,
+   "mu_sem": 0.592057761732852,
+   "rho_raw": 0.48199180256387897,
+   "rho_sem": 0.5541303982163814,
+   "rho_raw_theory": 0.222835355866374
+  },
+  {
+   "model_id": "gpt-5.2",
+   "harness_id": "codex",
+   "abort_rate": 0.20898876404494382,
+   "mu_sem": 0.7954545454545454,
+   "rho_raw": 0.5553527187377754,
+   "rho_sem": 0.5162238900166966,
+   "rho_raw_theory": 0.22526133382546765
+  },
+  {
+   "model_id": "gpt-5.2",
+   "harness_id": "droid",
+   "abort_rate": 0.12808988764044948,
+   "mu_sem": 0.7448453608247423,
+   "rho_raw": 0.6131416106486223,
+   "rho_sem": 0.626733542236796,
+   "rho_raw_theory": 0.39773474795796654
+  },
+  {
+   "model_id": "gpt-5.2",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.24269662921348312,
+   "mu_sem": 0.712166172106825,
+   "rho_raw": 0.6186008566183968,
+   "rho_sem": 0.5849719248015106,
+   "rho_raw_theory": 0.27679159368656847
+  },
+  {
+   "model_id": "gpt-5.3-codex",
+   "harness_id": "codebrain-1",
+   "abort_rate": 0.07640449438202246,
+   "mu_sem": 0.7615571776155717,
+   "rho_raw": 0.6367168528411852,
+   "rho_sem": 0.648197889485312,
+   "rho_raw_theory": 0.48123782704212564
+  },
+  {
+   "model_id": "gpt-5.3-codex",
+   "harness_id": "droid",
+   "abort_rate": 0.06292134831460672,
+   "mu_sem": 0.8249400479616307,
+   "rho_raw": 0.6952205033479566,
+   "rho_sem": 0.6994975170479097,
+   "rho_raw_theory": 0.5055774133118557
+  },
+  {
+   "model_id": "gpt-5.3-codex",
+   "harness_id": "mux",
+   "abort_rate": 0.0674157303370787,
+   "mu_sem": 0.8,
+   "rho_raw": 0.6175038784571766,
+   "rho_sem": 0.6637336764628422,
+   "rho_raw_theory": 0.48752119598598137
+  },
+  {
+   "model_id": "gpt-5.3-codex",
+   "harness_id": "opensage",
+   "abort_rate": 0.09662921348314601,
+   "mu_sem": 0.8681592039800995,
+   "rho_raw": 0.6706981199856306,
+   "rho_sem": 0.6346480929848116,
+   "rho_raw_theory": 0.3503786346686982
+  },
+  {
+   "model_id": "gpt-5.3-codex",
+   "harness_id": "spoox-o-m",
+   "abort_rate": 0.16404494382022472,
+   "mu_sem": 0.8548387096774194,
+   "rho_raw": 0.6502558497689901,
+   "rho_sem": 0.6925373767262635,
+   "rho_raw_theory": 0.294464711363923
+  },
+  {
+   "model_id": "gpt-5.3-codex",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.19550561797752808,
+   "mu_sem": 0.8044692737430168,
+   "rho_raw": 0.6289721285283153,
+   "rho_sem": 0.6332693842823612,
+   "rho_raw_theory": 0.28234940700487443
+  },
+  {
+   "model_id": "gpt-oss-120b",
+   "harness_id": "mini-swe-agent",
+   "abort_rate": 0.02921348314606742,
+   "mu_sem": 0.14583333333333334,
+   "rho_raw": 0.5133555926544241,
+   "rho_sem": 0.5299552455982166,
+   "rho_raw_theory": 0.511920119439115
+  },
+  {
+   "model_id": "gpt-oss-120b",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.13118279569892477,
+   "mu_sem": 0.2202970297029703,
+   "rho_raw": 0.4438319211515083,
+   "rho_sem": 0.45119708116200397,
+   "rho_raw_theory": 0.3779975546968916
+  },
+  {
+   "model_id": "gpt-oss-20b",
+   "harness_id": "mini-swe-agent",
+   "abort_rate": 0.004494382022471877,
+   "mu_sem": 0.033860045146726865,
+   "rho_raw": 0.3480973175296321,
+   "rho_sem": 0.34725957936214547,
+   "rho_raw_theory": 0.34564441852790295
+  },
+  {
+   "model_id": "gpt-oss-20b",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.05793991416309008,
+   "mu_sem": 0.03189066059225513,
+   "rho_raw": 0.08636624314662657,
+   "rho_sem": 0.1207516347674686,
+   "rho_raw_theory": 0.11353859463755346
+  },
+  {
+   "model_id": "grok-4",
+   "harness_id": "mini-swe-agent",
+   "abort_rate": 0.449438202247191,
+   "mu_sem": 0.46122448979591835,
+   "rho_raw": 0.48152115693626146,
+   "rho_sem": 0.48459991003702224,
+   "rho_raw_theory": 0.19267225338821367
+  },
+  {
+   "model_id": "grok-4",
+   "harness_id": "openhands",
+   "abort_rate": 0.4449438202247191,
+   "mu_sem": 0.4898785425101215,
+   "rho_raw": 0.45862811442633045,
+   "rho_sem": 0.5535511190914645,
+   "rho_raw_theory": 0.21526987964668062
+  },
+  {
+   "model_id": "grok-4",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.3662921348314607,
+   "mu_sem": 0.36524822695035464,
+   "rho_raw": 0.45395412529955503,
+   "rho_sem": 0.5612859421758386,
+   "rho_raw_theory": 0.2937724668113307
+  },
+  {
+   "model_id": "grok-code-fast-1",
+   "harness_id": "mini-swe-agent",
+   "abort_rate": 0.08539325842696632,
+   "mu_sem": 0.28255528255528256,
+   "rho_raw": 0.5868599238256454,
+   "rho_sem": 0.6109023338090223,
+   "rho_raw_theory": 0.5405560044613166
+  },
+  {
+   "model_id": "grok-code-fast-1",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.06516853932584266,
+   "mu_sem": 0.15144230769230768,
+   "rho_raw": 0.38408825004178504,
+   "rho_sem": 0.39868651778329195,
+   "rho_raw_theory": 0.368419740255241
+  },
+  {
+   "model_id": "kimi-k2-instruct-0905",
+   "harness_id": "openhands",
+   "abort_rate": 0.17078651685393254,
+   "mu_sem": 0.3224932249322493,
+   "rho_raw": 0.5730255667115206,
+   "rho_sem": 0.5721834898888413,
+   "rho_raw_theory": 0.4387910198534059
+  },
+  {
+   "model_id": "kimi-k2-instruct-0905",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.1298701298701299,
+   "mu_sem": 0.3208955223880597,
+   "rho_raw": 0.6122782997941657,
+   "rho_sem": 0.6430000309652583,
+   "rho_raw_theory": 0.5271441695300766
+  },
+  {
+   "model_id": "minimax-m2.1",
+   "harness_id": "claude-code",
+   "abort_rate": 0.18876404494382026,
+   "mu_sem": 0.4515235457063712,
+   "rho_raw": 0.5868454382670218,
+   "rho_sem": 0.6020332634262591,
+   "rho_raw_theory": 0.42270420623545846
+  },
+  {
+   "model_id": "minimax-m2.1",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.26741573033707866,
+   "mu_sem": 0.3987730061349693,
+   "rho_raw": 0.5306062389640964,
+   "rho_sem": 0.5214329335284053,
+   "rho_raw_theory": 0.3244471586398967
+  },
+  {
+   "model_id": "qwen3-coder-480b-a35b",
+   "harness_id": "openhands",
+   "abort_rate": 0.13258426966292136,
+   "mu_sem": 0.2927461139896373,
+   "rho_raw": 0.5938787522071807,
+   "rho_sem": 0.5820296190314919,
+   "rho_raw_theory": 0.4785966445650521
+  },
+  {
+   "model_id": "qwen3-coder-480b-a35b",
+   "harness_id": "terminus-2",
+   "abort_rate": 0.13978494623655913,
+   "mu_sem": 0.28,
+   "rho_raw": 0.4778566866874067,
+   "rho_sem": 0.49883653398589123,
+   "rho_raw_theory": 0.4069827812689424
+  }
+ ],
+ "yoonholee_join": {
+  "join": {
+   "n_harbor_trials": 32744,
+   "n_matched": 11170,
+   "n_matched_model_mismatch_dropped": 0,
+   "n_matched_reward_agree": 11170,
+   "n_matched_final": 11170
+  },
+  "yoonholee_drop_rule": {
+   "n_overlap_submissions": 28,
+   "n_trials": 11392,
+   "kept_given_in_reward_stats": 0.9880602334491669,
+   "kept_given_not_in_reward_stats": 0.47928994082840237,
+   "n_not_in_reward_stats": 169
+  },
+  "timeout_rule": {
+   "0.95": {
+    "factor": 0.95,
+    "n": 11170,
+    "tp": 1683,
+    "fp": 472,
+    "fn": 7,
+    "tn": 9008,
+    "precision": 0.7809744779582367,
+    "recall": 0.9958579881656805,
+    "z_accuracy": 0.9758281110116384,
+    "true_abort_rate": 0.13679498657117284,
+    "pred_abort_rate": 0.15810205908683972
+   },
+   "1.0": {
+    "factor": 1.0,
+    "n": 11170,
+    "tp": 1683,
+    "fp": 352,
+    "fn": 7,
+    "tn": 9128,
+    "precision": 0.827027027027027,
+    "recall": 0.9958579881656805,
+    "z_accuracy": 0.9805729632945389,
+    "true_abort_rate": 0.13679498657117284,
+    "pred_abort_rate": 0.15335720680393916
+   },
+   "1.01": {
+    "factor": 1.01,
+    "n": 11170,
+    "tp": 1619,
+    "fp": 331,
+    "fn": 71,
+    "tn": 9149,
+    "precision": 0.8302564102564103,
+    "recall": 0.9579881656804734,
+    "z_accuracy": 0.9759176365264101,
+    "true_abort_rate": 0.13679498657117284,
+    "pred_abort_rate": 0.146911369740376
+   },
+   "1.02": {
+    "factor": 1.02,
+    "n": 11170,
+    "tp": 1421,
+    "fp": 311,
+    "fn": 269,
+    "tn": 9169,
+    "precision": 0.8204387990762124,
+    "recall": 0.840828402366864,
+    "z_accuracy": 0.9608773500447627,
+    "true_abort_rate": 0.13679498657117284,
+    "pred_abort_rate": 0.12972247090420774
+   },
+   "1.03": {
+    "factor": 1.03,
+    "n": 11170,
+    "tp": 1181,
+    "fp": 297,
+    "fn": 509,
+    "tn": 9183,
+    "precision": 0.7990527740189445,
+    "recall": 0.6988165680473373,
+    "z_accuracy": 0.9418979409131603,
+    "true_abort_rate": 0.13679498657117284,
+    "pred_abort_rate": 0.1094897045658012
+   },
+   "1.05": {
+    "factor": 1.05,
+    "n": 11170,
+    "tp": 807,
+    "fp": 268,
+    "fn": 883,
+    "tn": 9212,
+    "precision": 0.7506976744186047,
+    "recall": 0.4775147928994083,
+    "z_accuracy": 0.9147717099373321,
+    "true_abort_rate": 0.13679498657117284,
+    "pred_abort_rate": 0.08021486123545207
+   }
+  },
+  "n_yoonholee_rows_raw": 52104,
+  "n_yoonholee_rows_after_dedup": 47152,
+  "timeout_factor_used": 1.0,
+  "yoonholee_only_duration_coverage": 1.0,
+  "n_yoonholee_only_trials": 36139,
+  "n_yoonholee_only_pairs": 81,
+  "n_yoonholee_missing_slot_rows": 157,
+  "cost_source_counts": {
+   "task_tokens_x_price": 32646,
+   "logged": 29269,
+   "global_median": 6282,
+   "token_price": 686
+  },
+  "n_tasks": 89
+ },
+ "rules": {
+  "Z_survive": "0 iff the trial is in exception_stats and reward != 1.0 (exceptions with reward 1.0 are 'benign' and keep Z=1, Y=1 so the official mean is reproduced and Z=0 => Y=0)",
+  "dedupe": "one primary run per (model_id, harness_id): Harbor > yoonholee-only, then median K>=5, then more trials, then latest start",
+  "two_core": "largest connected component of the 2-core of the bipartite graph of primary single-model pairs with median K_total >= 5",
+  "non_bridge": "in_2core and not a bridge (networkx.bridges) of that component",
+  "yoonholee_z_inference": "missing trial slots -> Z=0 (exogenous); duration >= factor x task agent timeout -> AgentTimeoutError; factor chosen by Z accuracy on the Harbor overlap"
+ }
+}
