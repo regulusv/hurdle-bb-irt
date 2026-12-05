@@ -1,7 +1,7 @@
-# Phase 5: Post-course causal 2x2 Harbor grid (turnkey, not run in the course)
+# Phase 5: Planned 2×2 Harbor experiment
 
 > [!CAUTION]
-> Personal compute only. Run these scripts on personal hardware or a personal cloud account with personal API keys. Never charge shared lab or institutional accounts. Nothing in this folder executed paid API calls during CS321M, and all course results spend $0.
+> Personal compute only. Run these scripts on personal hardware or a personal cloud account with personal API keys. Never charge shared lab or institutional accounts. The live experiment has not been run. The reported results incurred no API charges.
 
 ## Goal
 
